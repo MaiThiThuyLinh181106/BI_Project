@@ -1,0 +1,224 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "c9865976f8e03d42d3fe",
+  "position": {
+    "x": 45.384110308601443,
+    "y": 511.60269802423443,
+    "z": 10,
+    "height": 344.50665552438369,
+    "width": 1763.791559720647,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_KhuyenNghi"
+                    }
+                  },
+                  "Property": "STT"
+                }
+              },
+              "queryRef": "Sum(Dim_KhuyenNghi.STT)",
+              "nativeQueryRef": "STT"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_KhuyenNghi"
+                    }
+                  },
+                  "Property": "Chiến lược hành động"
+                }
+              },
+              "queryRef": "Dim_KhuyenNghi.Chiến lược hành động",
+              "nativeQueryRef": "Chiến lược hành động"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_KhuyenNghi"
+                    }
+                  },
+                  "Property": "Căn cứ cốt lõi (Insight)"
+                }
+              },
+              "queryRef": "Dim_KhuyenNghi.Căn cứ cốt lõi (Insight)",
+              "nativeQueryRef": "Căn cứ cốt lõi (Insight)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_KhuyenNghi"
+                    }
+                  },
+                  "Property": "KPI theo dõi"
+                }
+              },
+              "queryRef": "Dim_KhuyenNghi.KPI theo dõi",
+              "nativeQueryRef": "KPI theo dõi"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_KhuyenNghi"
+                    }
+                  },
+                  "Property": "Mục tiêu định lượng"
+                }
+              },
+              "queryRef": "Dim_KhuyenNghi.Mục tiêu định lượng",
+              "nativeQueryRef": "Mục tiêu định lượng"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim_KhuyenNghi"
+                  }
+                },
+                "Property": "STT"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "460.37085957064073D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Dim_KhuyenNghi.Chiến lược hành động"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "451.9735066669383D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Dim_KhuyenNghi.Căn cứ cốt lõi (Insight)"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'AlternatingRowsNew'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bảng tổng hợp khuyến nghị chiến lược & Mục tiêu định lượng'"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

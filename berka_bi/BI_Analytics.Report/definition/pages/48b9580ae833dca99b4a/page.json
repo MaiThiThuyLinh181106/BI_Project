@@ -4,5 +4,10 @@
   "displayName": "8 Khuyến nghị",
   "displayOption": "FitToPage",
   "height": 1080,
-  "width": 1920
+  "width": 1920,
+  "pageBinding": {
+    "name": "a5c3cb5885c39a3c706a",
+    "type": "Default",
+    "parameters": []
+  }
 }

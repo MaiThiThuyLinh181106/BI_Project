@@ -44,6 +44,7 @@ ref table 'Chọn chỉ số'
 ref table WhatIf_DaysToLoan
 ref table ML_CustomerSegment
 ref table ML_LoanCreditScoring
+ref table Dim_KhuyenNghi
 
 ref cultureInfo en-US
 

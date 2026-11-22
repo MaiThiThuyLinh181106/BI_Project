@@ -41,7 +41,7 @@
             "numericStart": {
               "expr": {
                 "Literal": {
-                  "Value": "210D"
+                  "Value": "180D"
                 }
               }
             },
@@ -85,7 +85,7 @@
                         },
                         "Right": {
                           "Literal": {
-                            "Value": "210D"
+                            "Value": "180D"
                           }
                         }
                       }
@@ -165,6 +165,11 @@
           }
         }
       ]
+    },
+    "syncGroup": {
+      "groupName": "WhatIf_DaysToLoan",
+      "fieldChanges": true,
+      "filterChanges": true
     },
     "drillFilterOtherVisuals": true
   }

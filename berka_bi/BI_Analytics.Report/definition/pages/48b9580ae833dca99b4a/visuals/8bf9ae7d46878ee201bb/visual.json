@@ -1,0 +1,358 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "8bf9ae7d46878ee201bb",
+  "position": {
+    "x": 45.384110308601443,
+    "y": 117.58610398137647,
+    "z": 5,
+    "height": 358.94705425893869,
+    "width": 1763.791559720647,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_LoanCreditScoring"
+                    }
+                  },
+                  "Property": "Risk_Group"
+                }
+              },
+              "queryRef": "ML_LoanCreditScoring.Risk_Group",
+              "nativeQueryRef": "Risk_Group",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ML_CustomerSegment"
+                    }
+                  },
+                  "Property": "Segment_Name"
+                }
+              },
+              "queryRef": "ML_CustomerSegment.Segment_Name",
+              "nativeQueryRef": "Segment_Name",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_M_RuiRo"
+                    }
+                  },
+                  "Property": "Tổng số khoản vay"
+                }
+              },
+              "queryRef": "_M_RuiRo.Tổng số khoản vay",
+              "nativeQueryRef": "Tổng số khoản vay"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_M_RuiRo"
+                    }
+                  },
+                  "Property": "Tổng giải ngân"
+                }
+              },
+              "queryRef": "_M_RuiRo.Tổng giải ngân",
+              "nativeQueryRef": "Tổng giải ngân"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_M_RuiRo"
+                    }
+                  },
+                  "Property": "Tỷ lệ nợ xấu (NPL)"
+                }
+              },
+              "queryRef": "_M_RuiRo.Tỷ lệ nợ xấu (NPL)",
+              "nativeQueryRef": "Tỷ lệ nợ xấu (NPL)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_M_RuiRo"
+                  }
+                },
+                "Property": "Tỷ lệ nợ xấu (NPL)"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "rowHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "autoExpand": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "109.80463402530548D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "ML_LoanCreditScoring"
+                          }
+                        },
+                        "Property": "Risk_Group"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Rủi ro cao'"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "metadata": "_M_RuiRo.Tỷ lệ nợ xấu (NPL)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "117.86754583185169D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "ML_LoanCreditScoring"
+                          }
+                        },
+                        "Property": "Risk_Group"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Rủi ro thấp'"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "metadata": "_M_RuiRo.Tổng số khoản vay"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "107.55296559399204D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "ML_LoanCreditScoring"
+                          }
+                        },
+                        "Property": "Risk_Group"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Rủi ro trung bình'"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "metadata": "_M_RuiRo.Tổng số khoản vay"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "115.80464365115347D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "scopeId": {
+                  "Comparison": {
+                    "ComparisonKind": 0,
+                    "Left": {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Entity": "ML_LoanCreditScoring"
+                          }
+                        },
+                        "Property": "Risk_Group"
+                      }
+                    },
+                    "Right": {
+                      "Literal": {
+                        "Value": "'Rủi ro cao'"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "metadata": "_M_RuiRo.Tổng số khoản vay"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Ma trận Phân khúc khách hàng × Tầng rủi ro tín dụng'"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Minimal'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
