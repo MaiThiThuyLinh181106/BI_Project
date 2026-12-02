@@ -263,7 +263,10 @@ print("="*50)
 final_model = LogisticRegressionPure(lr=0.08, epochs=400, l2=0.02)
 final_model.fit(X_norm, y)
 pd_scores = final_model.predict_proba(X_norm)
-
+# Hiệu chỉnh PD về tỷ lệ vỡ nợ thật (bỏ ảnh hưởng của class weight)
+ratio = y.sum() / (len(y) - y.sum())
+odds = pd_scores / (1 - pd_scores) * ratio
+df['PD_Calibrated'] = np.round(odds / (1 + odds), 4)
 # Phân loại rủi ro (Risk Tier)
 # - Thấp (Low Risk): PD < 0.25
 # - Trung bình (Medium Risk): 0.25 <= PD < 0.55
@@ -290,7 +293,8 @@ df['Predicted_Default'] = (pd_scores >= 0.5).astype(int)
 os.makedirs('data/berka', exist_ok=True)
 output_cols = ['loan_id', 'account_id', 'LoanAmount', 'LoanDuration', 'MonthlyPayment',
                'DaysToLoan', 'AvgBalance_90d', 'MinBalance_90d', 'NegBalanceCount_90d',
-               'DSR', 'Status', 'Default', 'PD_Score', 'Risk_Group', 'Risk_Order', 'Predicted_Default']
+               'DSR', 'Status', 'Default', 'PD_Score', 'PD_Calibrated',
+               'Risk_Group', 'Risk_Order', 'Predicted_Default']
 
 out_csv = 'data/berka/ml_loan_credit_scoring.csv'
 df[output_cols].to_csv(out_csv, index=False, encoding='utf-8-sig')
@@ -302,11 +306,13 @@ summary = df.groupby('Risk_Group').agg(
     So_khoan_vay=('loan_id', 'count'),
     So_khoan_vo_no=('Default', 'sum'),
     Ty_le_vo_no_thuc_te=('Default', 'mean'),
-    PD_Trung_Binh=('PD_Score', 'mean')
+    PD_Trung_Binh=('PD_Score', 'mean'),
+    PD_Hieu_Chinh=('PD_Calibrated', 'mean')
 ).reindex(['Rủi ro thấp', 'Rủi ro trung bình', 'Rủi ro cao'])
-summary['Ty_le_vo_no_thuc_te'] = (summary['Ty_le_vo_no_thuc_te'] * 100).round(2).astype(str) + '%'
-summary['PD_Trung_Binh'] = (summary['PD_Trung_Binh'] * 100).round(2).astype(str) + '%'
+for c in ['Ty_le_vo_no_thuc_te', 'PD_Trung_Binh', 'PD_Hieu_Chinh']:
+    summary[c] = (summary[c] * 100).round(2).astype(str) + '%'
 print(summary)
+print(f"PD hiệu chỉnh bình quân: {df['PD_Calibrated'].mean()*100:.2f}% | Tỷ lệ vỡ nợ thực tế: {y.mean()*100:.2f}%")
 
 # 8. VẼ BIỂU ĐỒ ĐÁNH GIÁ (ROC Curve & Feature Importance)
 os.makedirs('ml', exist_ok=True)

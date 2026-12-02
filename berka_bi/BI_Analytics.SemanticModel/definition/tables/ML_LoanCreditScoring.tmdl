@@ -166,6 +166,16 @@ table ML_LoanCreditScoring
 
 		annotation SummarizationSetBy = User
 
+	column PD_Calibrated
+		dataType: double
+		lineageTag: 81a24250-be48-4401-b4ab-073f4275285a
+		summarizeBy: none
+		sourceColumn: PD_Calibrated
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	partition ML_LoanCreditScoring = m
 		mode: import
 		queryGroup: Dimension
@@ -173,7 +183,7 @@ table ML_LoanCreditScoring
 				let
 				    Source = Csv.Document(
 				        File.Contents(DataFolder & "ml_loan_credit_scoring.csv"),
-				        [Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.None]
+				        [Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.None]
 				    ),
 				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
 				    ChangedType = Table.TransformColumnTypes(
@@ -192,6 +202,7 @@ table ML_LoanCreditScoring
 				            {"Status", type text},
 				            {"Default", Int64.Type},
 				            {"PD_Score", type number},
+				            {"PD_Calibrated", type number},
 				            {"Risk_Group", type text},
 				            {"Risk_Order", Int64.Type},
 				            {"Predicted_Default", Int64.Type}

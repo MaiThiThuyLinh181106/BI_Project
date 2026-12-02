@@ -53,11 +53,13 @@ table Dim_KhuyenNghi
 				    "KPI theo dõi", STRING,
 				    "Mục tiêu định lượng", STRING,
 				    {
-				        { 1, "Tăng trưởng tín dụng chọn lọc (Ưu tiên Khách VIP rủi ro thấp)", "LDR chỉ 23.6%, đọng vốn 197M; Khách VIP rủi ro thấp nợ xấu 0%", "Tỷ lệ LDR, Tăng trưởng dư nợ", "Nâng LDR lên 50–60%, giữ NPL ≤ 3%" },
-				        { 2, "Siết thẩm định bằng quy tắc 180 ngày & Trần DSR 40%", "Khách nợ xấu mở TK vội (351 ngày vs 451 ngày); DSR cao (45.2%)", "Nợ xấu tránh được, NPL mới", "Tránh 14–23 khoản nợ xấu, hạ NPL < 14.6%" },
-				        { 3, "Xử lý dứt điểm 45 khoản nợ nhóm D & Trích lập dự phòng EL", "45 khoản nợ quá hạn (9.4M CZK) nguy cơ mất vốn cao nếu chuyển nhóm B", "Tỷ lệ quá hạn, Tỷ lệ thu hồi nợ", "Thu hồi ≥ 40% dư nợ nhóm D (3.8M), hạ nợ quá hạn < 5%" },
-				        { 4, "Chiến dịch bán chéo mở thẻ Classic/Gold cho khách hàng VIP", "641 TK top 25% số dư chưa có thẻ; chênh lệch phí - lãi âm -25M", "Tỷ lệ có thẻ, Thu nhập phí thẻ", "Chuyển đổi 35% tệp mục tiêu (224 thẻ mới), tỷ lệ có thẻ đạt 24.8%" }
-				    }
+				    { 1, "Tăng trưởng tín dụng chọn lọc cho nhóm rủi ro thấp", "LDR 23,6%: khoảng 150M tiền gửi chưa cho vay; nhóm Khách giá trị cao × Rủi ro thấp có 175 khoản vay, NPL 0%", "LDR, NPL", "LDR 50–60% trong 2 năm, giữ NPL ≤ 3%" },
+				    { 2, "Duyệt vay theo tầng rủi ro của mô hình chấm điểm (thay quy tắc số ngày mở tài khoản)", "Từ chối tầng rủi ro cao: NPL 15,1% → 4,6%, tránh 52 khoản xấu; quy tắc 210 ngày chỉ tránh 19 khoản với cùng 92 khoản vay tốt bị bỏ lỡ", "NPL, Số khoản rủi ro cao", "NPL ≤ 5% trong 1 năm, tiến tới 3%" },
+				    { 3, "Xử lý sớm 45 khoản quá hạn nhóm D, trích lập dự phòng theo tổn thất dự kiến", "45 khoản nhóm D (9,4M CZK); tổn thất dự kiến 2,9M, 77% đến từ tầng rủi ro cao", "Tỷ lệ quá hạn, Tổn thất dự kiến mô hình", "Trích lập 2,9M; thu hồi ≥ 40% dư nợ nhóm D; quá hạn < 5%" },
+				    { 4, "Chiến dịch mở thẻ cho khách số dư cao chưa có thẻ", "641 TK số dư cao chưa có thẻ, 93% thuộc 2 phân khúc Giá trị cao và Giao dịch tích cực; chênh lệch phí – lãi −25M", "Tỷ lệ TK có thẻ, Thu nhập phí", "224 thẻ mới, tỷ lệ có thẻ 24,8% trong 1 năm" },
+				    { 5, "Gói tiết kiệm tự động cho khách nhận lương hưu", "16,4% TK nhận lương hưu đều đặn nhưng số dư bình quân thấp hơn hẳn nhóm còn lại", "Số dư BQ nhóm nhận lương hưu", "Tăng số dư BQ của nhóm 20% trong 1 năm" },
+				    { 6, "Kế hoạch thanh khoản theo lịch cao điểm", "Giao dịch của khách dồn vào ngày 5–14 hằng tháng và tháng 1", "Số GD BQ mỗi ngày, Dòng tiền ròng theo tháng", "Không thiếu hụt tiền mặt trong giai đoạn cao điểm" }
+				}
 				)
 
 	annotation PBI_Id = f6fd411c0bd14502a07cdc3102b9043c

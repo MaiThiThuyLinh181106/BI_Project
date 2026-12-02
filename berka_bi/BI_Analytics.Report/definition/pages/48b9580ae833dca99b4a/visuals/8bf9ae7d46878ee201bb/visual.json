@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "8bf9ae7d46878ee201bb",
   "position": {
-    "x": 45.384110308601443,
-    "y": 117.58610398137647,
-    "z": 5,
-    "height": 358.94705425893869,
-    "width": 1763.791559720647,
-    "tabOrder": 5
+    "x": 48.20083682008368,
+    "y": 86.359832635983267,
+    "z": 5000,
+    "height": 333.3891213389121,
+    "width": 1837.6569037656905,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "ML_LoanCreditScoring.Risk_Group",
-              "nativeQueryRef": "Risk_Group",
-              "active": true
+              "nativeQueryRef": "Tầng rủi ro",
+              "active": true,
+              "displayName": "Tầng rủi ro"
             }
           ]
         },
@@ -46,8 +47,9 @@
                 }
               },
               "queryRef": "ML_CustomerSegment.Segment_Name",
-              "nativeQueryRef": "Segment_Name",
-              "active": true
+              "nativeQueryRef": "Phân khúc",
+              "active": true,
+              "displayName": "Phân khúc"
             }
           ]
         },
@@ -165,15 +167,7 @@
       ],
       "columnWidth": [
         {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "109.80463402530548D"
-                }
-              }
-            }
-          },
+          "properties": {},
           "selector": {
             "data": [
               {

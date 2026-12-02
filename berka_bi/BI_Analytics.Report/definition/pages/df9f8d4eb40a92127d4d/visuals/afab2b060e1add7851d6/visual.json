@@ -4,10 +4,10 @@
   "position": {
     "x": 988.21818886761832,
     "y": 881.021639566724,
-    "z": 9006,
+    "z": 15000,
     "height": 182.56912302808541,
     "width": 870.97196306976525,
-    "tabOrder": 9006
+    "tabOrder": 15000
   },
   "visual": {
     "visualType": "textbox",
@@ -39,7 +39,7 @@
                     }
                   },
                   {
-                    "value": " chỉ gồm 144/682 khoản (21,1%) nhưng có xác suất vỡ nợ bình quân tới 74,2% và chiếm 10,38/19,17 triệu CZK (54,1%) tổng tổn thất dự kiến toàn danh mục (so với PD 12,8% ở nhóm ",
+                    "value": " chỉ gồm 144/682 khoản (21,1%) nhưng có PD bình quân 32,7% và chiếm 2,26/2,94 triệu CZK (76,8%) tổn thất dự kiến; nhóm ",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
@@ -52,7 +52,7 @@
                     }
                   },
                   {
-                    "value": ").",
+                    "value": " có PD chỉ 1,9%. Tài khoản nhóm rủi ro cao có số dư âm trước ngày vay (0,53 lần/90 ngày), hai nhóm còn lại gần như không có.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
@@ -69,7 +69,7 @@
                     }
                   },
                   {
-                    "value": " Kích hoạt cảnh báo sớm và siết chặt xét duyệt với 144 khoản ",
+                    "value": " Siết xét duyệt và cảnh báo sớm 144 khoản ",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
@@ -82,7 +82,7 @@
                     }
                   },
                   {
-                    "value": "; trích lập dự phòng theo mức tổn thất dự kiến 19,2 triệu CZK và ưu tiên mở rộng cho vay ở nhóm ",
+                    "value": "; trích lập dự phòng theo tổn thất dự kiến 2,9 triệu CZK; ưu tiên mở rộng cho vay ở nhóm ",
                     "textStyle": {
                       "fontSize": "16pt"
                     }

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "c9865976f8e03d42d3fe",
   "position": {
-    "x": 45.384110308601443,
-    "y": 511.60269802423443,
-    "z": 10,
-    "height": 344.50665552438369,
-    "width": 1763.791559720647,
-    "tabOrder": 10
+    "x": 46.19246861924686,
+    "y": 419.74895397489541,
+    "z": 6000,
+    "height": 484.01673640167365,
+    "width": 1839.6652719665271,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "tableEx",
@@ -173,13 +173,27 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "451.9735066669383D"
+                  "Value": "500.17834361007965D"
                 }
               }
             }
           },
           "selector": {
             "metadata": "Dim_KhuyenNghi.Căn cứ cốt lõi (Insight)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "385.66528535013134D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Dim_KhuyenNghi.Mục tiêu định lượng"
           }
         }
       ]

@@ -14734,9 +14734,338 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "ML_loan_credit_scoring.PD_calibrated": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "ML_LoanCreditScoring",
+			          "ConceptualProperty": "PD_Calibrated"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "PD calibrated": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PD_Calibrated": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_KhuyenNghi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim khuyen nghi": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Dim_KhuyenNghi": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi.stt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_KhuyenNghi",
+			          "ConceptualProperty": "STT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stt": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi.chiến_lược_hành_động": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_KhuyenNghi",
+			          "ConceptualProperty": "Chiến lược hành động"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "chiến lược hành động": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi.căn_cứ_cốt_lõi_insight": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_KhuyenNghi",
+			          "ConceptualProperty": "Căn cứ cốt lõi (Insight)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "căn cứ cốt lõi (insight)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "căn cứ cốt lõi": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi.KPI_theo_dõi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_KhuyenNghi",
+			          "ConceptualProperty": "KPI theo dõi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KPI theo dõi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi.mục_tiêu_định_lượng": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Dim_KhuyenNghi",
+			          "ConceptualProperty": "Mục tiêu định lượng"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mục tiêu định lượng": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "dim_khuyen_nghi_has_căn_cứ_cốt_lõi_insight": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_KhuyenNghi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_khuyen_nghi": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi"
+			          }
+			        },
+			        "dim_khuyen_nghi.căn_cứ_cốt_lõi_insight": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi.căn_cứ_cốt_lõi_insight"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_khuyen_nghi"
+			            },
+			            "Object": {
+			              "Role": "dim_khuyen_nghi.căn_cứ_cốt_lõi_insight"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_khuyen_nghis_have_căn_cứ_cốt_lõi_insight"
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi_has_chiến_lược_hành_động": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_KhuyenNghi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_khuyen_nghi": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi"
+			          }
+			        },
+			        "dim_khuyen_nghi.chiến_lược_hành_động": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi.chiến_lược_hành_động"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_khuyen_nghi"
+			            },
+			            "Object": {
+			              "Role": "dim_khuyen_nghi.chiến_lược_hành_động"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_khuyen_nghis_have_chiến_lược_hành_độngs"
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi_has_stt": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_KhuyenNghi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_khuyen_nghi": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi"
+			          }
+			        },
+			        "dim_khuyen_nghi.stt": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi.stt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_khuyen_nghi"
+			            },
+			            "Object": {
+			              "Role": "dim_khuyen_nghi.stt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_khuyen_nghis_have_stts"
+			        }
+			      ]
+			    },
+			    "ML_loan_credit_scoring_has_PD_calibrated": {
+			      "Binding": {
+			        "ConceptualEntity": "ML_LoanCreditScoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ML_loan_credit_scoring": {
+			          "Target": {
+			            "Entity": "ML_loan_credit_scoring"
+			          }
+			        },
+			        "ML_loan_credit_scoring.PD_calibrated": {
+			          "Target": {
+			            "Entity": "ML_loan_credit_scoring.PD_calibrated"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ML_loan_credit_scoring"
+			            },
+			            "Object": {
+			              "Role": "ML_loan_credit_scoring.PD_calibrated"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ML_loan_credit_scoring_have_PD_calibrated"
+			        }
+			      ]
+			    },
+			    "ML_loan_credit_scoring_has_risk_group": {
+			      "Binding": {
+			        "ConceptualEntity": "ML_LoanCreditScoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ML_loan_credit_scoring": {
+			          "Target": {
+			            "Entity": "ML_loan_credit_scoring"
+			          }
+			        },
+			        "ML_loan_credit_scoring.risk_group": {
+			          "Target": {
+			            "Entity": "ML_loan_credit_scoring.risk_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ML_loan_credit_scoring"
+			            },
+			            "Object": {
+			              "Role": "ML_loan_credit_scoring.risk_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ML_loan_credit_scoring_have_risk_groups"
+			        }
+			      ]
+			    },
+			    "ML_loan_credit_scoring_has_PD_score": {
+			      "Binding": {
+			        "ConceptualEntity": "ML_LoanCreditScoring"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "ML_loan_credit_scoring": {
+			          "Target": {
+			            "Entity": "ML_loan_credit_scoring"
+			          }
+			        },
+			        "ML_loan_credit_scoring.PD_score": {
+			          "Target": {
+			            "Entity": "ML_loan_credit_scoring.PD_score"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ML_loan_credit_scoring"
+			            },
+			            "Object": {
+			              "Role": "ML_loan_credit_scoring.PD_score"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ML_loan_credit_scoring_have_PD_scores"
+			        }
+			      ]
+			    },
 			    "ML_loan_credit_scoring_has_status": {
 			      "Binding": {
 			        "ConceptualEntity": "ML_LoanCreditScoring"
@@ -21329,20 +21658,20 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "ML_loan_credit_scoring_has_PD_score": {
+			    "dim_khuyen_nghi_has_KPI_theo_dõi": {
 			      "Binding": {
-			        "ConceptualEntity": "ML_LoanCreditScoring"
+			        "ConceptualEntity": "Dim_KhuyenNghi"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "ML_loan_credit_scoring": {
+			        "dim_khuyen_nghi": {
 			          "Target": {
-			            "Entity": "ML_loan_credit_scoring"
+			            "Entity": "dim_khuyen_nghi"
 			          }
 			        },
-			        "ML_loan_credit_scoring.PD_score": {
+			        "dim_khuyen_nghi.KPI_theo_dõi": {
 			          "Target": {
-			            "Entity": "ML_loan_credit_scoring.PD_score"
+			            "Entity": "dim_khuyen_nghi.KPI_theo_dõi"
 			          }
 			        }
 			      },
@@ -21350,32 +21679,32 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "ML_loan_credit_scoring"
+			              "Role": "dim_khuyen_nghi"
 			            },
 			            "Object": {
-			              "Role": "ML_loan_credit_scoring.PD_score"
+			              "Role": "dim_khuyen_nghi.KPI_theo_dõi"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "ML_loan_credit_scoring_have_PD_scores"
+			          "ID": "dim_khuyen_nghis_have_KPI_theo_dõis"
 			        }
 			      ]
 			    },
-			    "ML_loan_credit_scoring_has_risk_group": {
+			    "dim_khuyen_nghi_has_mục_tiêu_định_lượng": {
 			      "Binding": {
-			        "ConceptualEntity": "ML_LoanCreditScoring"
+			        "ConceptualEntity": "Dim_KhuyenNghi"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "ML_loan_credit_scoring": {
+			        "dim_khuyen_nghi": {
 			          "Target": {
-			            "Entity": "ML_loan_credit_scoring"
+			            "Entity": "dim_khuyen_nghi"
 			          }
 			        },
-			        "ML_loan_credit_scoring.risk_group": {
+			        "dim_khuyen_nghi.mục_tiêu_định_lượng": {
 			          "Target": {
-			            "Entity": "ML_loan_credit_scoring.risk_group"
+			            "Entity": "dim_khuyen_nghi.mục_tiêu_định_lượng"
 			          }
 			        }
 			      },
@@ -21383,15 +21712,15 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "ML_loan_credit_scoring"
+			              "Role": "dim_khuyen_nghi"
 			            },
 			            "Object": {
-			              "Role": "ML_loan_credit_scoring.risk_group"
+			              "Role": "dim_khuyen_nghi.mục_tiêu_định_lượng"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "ML_loan_credit_scoring_have_risk_groups"
+			          "ID": "dim_khuyen_nghis_have_mục_tiêu_định_lượngs"
 			        }
 			      ]
 			    },

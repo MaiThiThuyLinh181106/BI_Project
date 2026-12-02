@@ -273,7 +273,7 @@
         }
       ],
       "name": "All tables",
-      "zoomValue": 16.052122311716648,
+      "zoomValue": 31.883045092303831,
       "pinKeyFieldsToTop": false,
       "showExtraHeaderInfo": false,
       "hideKeyFieldsWhenCollapsed": false,
@@ -282,7 +282,7 @@
     {
       "ordinal": 1,
       "scrollPosition": {
-        "x": 0,
+        "x": 60.799999237060547,
         "y": 0
       },
       "nodes": [
@@ -505,6 +505,6 @@
       "tablesLocked": false
     }
   ],
-  "selectedDiagram": "All tables",
+  "selectedDiagram": "Fact Constellation Schema",
   "defaultDiagram": "All tables"
 }

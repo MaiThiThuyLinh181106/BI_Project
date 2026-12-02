@@ -179,7 +179,7 @@ table _M_RuiRo
 		displayFolder: 6 Rủi ro & cảnh báo sớm
 		lineageTag: bc750548-8583-413b-bb84-9122a38136b2
 
-	measure 'Xác suất vỡ nợ bình quân' = AVERAGE(ML_LoanCreditScoring[PD_Score])
+	measure 'Xác suất vỡ nợ bình quân' = AVERAGE ( ML_LoanCreditScoring[PD_Calibrated] )
 		formatString: 0.00%
 		displayFolder: 7 Phân khúc & chấm điểm
 		lineageTag: e1b2c3d4-5f6a-4b7c-8d9e-0f1a2b3c4d5e
@@ -196,13 +196,35 @@ table _M_RuiRo
 
 	measure 'Tổn thất dự kiến mô hình' =
 			
-			SUMX(
-			    Fact_Loan,
-			    RELATED(ML_LoanCreditScoring[PD_Score]) * 0.45 * Fact_Loan[amount]
+			SUMX (
+			    FILTER ( Fact_Loan, Fact_Loan[status] IN { "C", "D" } ),
+			    RELATED ( ML_LoanCreditScoring[PD_Calibrated] ) * 0.45 * Fact_Loan[EstimatedOutstandingBalance]
 			)
 		formatString: #,0
 		displayFolder: 7 Phân khúc & chấm điểm
 		lineageTag: a3b4c5d6-7e8f-4a9b-0c1d-2e3f4a5b6c7d
+
+	measure 'Nợ xấu tránh được (mô hình)' =
+			
+			CALCULATE ( COUNTROWS ( Fact_Loan ),
+			    ML_LoanCreditScoring[Risk_Group] = "Rủi ro cao",
+			    Fact_Loan[status] IN { "B", "D" } )
+		formatString: 0
+		lineageTag: 19b6bec8-3efa-455d-9108-e37885522b68
+
+	measure 'Vay tốt bị bỏ lỡ (mô hình)' =
+			
+			CALCULATE ( COUNTROWS ( Fact_Loan ),
+			    ML_LoanCreditScoring[Risk_Group] = "Rủi ro cao",
+			    Fact_Loan[status] IN { "A", "C" } )
+		formatString: 0
+		lineageTag: 9662bbab-a49c-4ee0-85bb-673ae70e58c9
+
+	measure 'NPL nếu loại tầng rủi ro cao' =
+			
+			CALCULATE ( [Tỷ lệ nợ xấu (NPL)], ML_LoanCreditScoring[Risk_Group] <> "Rủi ro cao" )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 250832a3-555d-42ce-9b7d-23b03bd56ab0
 
 	column Column1
 		dataType: string
