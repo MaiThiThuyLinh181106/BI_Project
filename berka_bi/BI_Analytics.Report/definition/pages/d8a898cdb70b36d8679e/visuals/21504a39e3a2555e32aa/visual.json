@@ -19,14 +19,14 @@
               {
                 "textRuns": [
                   {
-                    "value": "Phát hiện & khuyến nghị",
+                    "value": "Phát hiện:",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "16pt"
                     }
                   },
                   {
-                    "value": ": 16,4% TK nhận lương hưu nhưng số dư thấp hơn ~38%. Lương ở Prague cao hơn ~1/3 các vùng khác, nhưng số dư BQ/TK chỉ cao hơn mức chung 2,6%.",
+                    "value": " 16,4% TK nhận lương hưu nhưng số dư thấp hơn ~38%. Lương ở Prague cao hơn ~1/3 các vùng khác, nhưng số dư BQ/TK chỉ cao hơn mức chung 2,6%.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
