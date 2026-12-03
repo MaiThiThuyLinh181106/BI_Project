@@ -1,10 +1,7 @@
 {
   "version": "1.0.0",
   "tabOrder": [
-    "Linh_Measure_T1",
-    "Linh_KiemTra_SoDu",
-    "Linh_Measure_T3",
-    "Linh_Measure_T4"
+    "Query 1"
   ],
-  "defaultTab": "Linh_Measure_T4"
+  "defaultTab": "Query 1"
 }

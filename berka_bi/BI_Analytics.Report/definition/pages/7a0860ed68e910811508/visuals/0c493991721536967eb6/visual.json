@@ -30,18 +30,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "NPL 15,1%, gấp 5 lần ngưỡng 3%; cao nhất tại north Moravia (21,4%).",
-                    "textStyle": {
-                      "fontSize": "16pt"
-                    }
-                  }
-                ],
-                "listType": "bullet"
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": " Chặn theo số ngày mở tài khoản làm mất nhiều khoản vay tốt mà NPL gần như không giảm.",
+                    "value": "NPL 15,1% (gấp 5 ngưỡng 3%), cao nhất north Moravia 21,4%. Chặn theo số ngày mở TK (210 ngày) chỉ tránh 19 khoản xấu, mất 92 khoản tốt, NPL còn 14,7%. 45 khoản nhóm D còn dư nợ 5,9M.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }

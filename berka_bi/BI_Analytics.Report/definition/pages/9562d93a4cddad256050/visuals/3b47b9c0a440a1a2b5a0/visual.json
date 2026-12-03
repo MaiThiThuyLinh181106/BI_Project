@@ -30,39 +30,35 @@
               {
                 "textRuns": [
                   {
-                    "value": "• Giải ngân tăng từ 13M (1994) lên 31M (1997), giảm còn 25M năm 1998.",
+                    "value": "Giải ngân: 13M (1994) → 31M (1997) → 25M (1998).",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
               },
               {
                 "textRuns": [
                   {
-                    "value": " • 61% giá trị giải ngân thuộc kỳ hạn 48–60 tháng.",
+                    "value": "61% giá trị thuộc kỳ hạn 48–60 tháng; chỉ 15,2% TK có vay.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
               },
               {
                 "textRuns": [
                   {
-                    "value": " • Chỉ 15,2% tài khoản có khoản vay.",
+                    "value": "NPL kỳ hạn 12 tháng 8,8%; 24–60 tháng đều ~15–16%.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
-              },
-              {
-                "textRuns": [
-                  {
-                    "value": ""
-                  }
-                ]
+                ],
+                "listType": "bullet"
               }
             ]
           }

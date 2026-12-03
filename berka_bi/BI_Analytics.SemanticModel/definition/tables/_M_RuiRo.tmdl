@@ -226,6 +226,15 @@ table _M_RuiRo
 		formatString: 0.00%;-0.00%;0.00%
 		lineageTag: 250832a3-555d-42ce-9b7d-23b03bd56ab0
 
+	measure 'Dư nợ quá hạn (nhóm D)' =
+			
+			CALCULATE (
+			    SUM ( Fact_Loan[EstimatedOutstandingBalance] ),
+			    Fact_Loan[status] = "D"
+			)
+		formatString: #,0.00
+		lineageTag: 5f94e3ae-0571-4af5-bce9-e7378eb01314
+
 	column Column1
 		dataType: string
 		isHidden

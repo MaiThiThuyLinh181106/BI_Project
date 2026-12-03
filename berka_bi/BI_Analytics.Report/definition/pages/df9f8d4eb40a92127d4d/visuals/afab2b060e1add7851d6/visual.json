@@ -19,40 +19,14 @@
               {
                 "textRuns": [
                   {
-                    "value": "Phát hiện: ",
+                    "value": "Phát hiện:",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "16pt"
                     }
                   },
                   {
-                    "value": "Mô hình phân tầng rủi ro rõ rệt: nhóm ",
-                    "textStyle": {
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": "Rủi ro cao",
-                    "textStyle": {
-                      "fontStyle": "italic",
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": " chỉ gồm 144/682 khoản (21,1%) nhưng có PD bình quân 32,7% và chiếm 2,26/2,94 triệu CZK (76,8%) tổn thất dự kiến; nhóm ",
-                    "textStyle": {
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": "Rủi ro thấp",
-                    "textStyle": {
-                      "fontStyle": "italic",
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": " có PD chỉ 1,9%. Tài khoản nhóm rủi ro cao có số dư âm trước ngày vay (0,53 lần/90 ngày), hai nhóm còn lại gần như không có.",
+                    "value": " Tầng Rủi ro cao chỉ có 146/682 khoản (21%) nhưng PD 32,7% (vỡ nợ thực tế 35%) và gánh 78% tổn thất dự kiến (2,28/2,92M). Tầng Rủi ro thấp: PD 1,8%. Có số dư âm trước khi vay là tín hiệu mạnh nhất (15/15 khoản vỡ nợ). Điểm out-of-fold, AUC 0,84.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
@@ -62,40 +36,14 @@
               {
                 "textRuns": [
                   {
-                    "value": "Khuyến nghị:",
+                    "value": "Khuyến nghị: ",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "16pt"
                     }
                   },
                   {
-                    "value": " Siết xét duyệt và cảnh báo sớm 144 khoản ",
-                    "textStyle": {
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": "Rủi ro cao",
-                    "textStyle": {
-                      "fontStyle": "italic",
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": "; trích lập dự phòng theo tổn thất dự kiến 2,9 triệu CZK; ưu tiên mở rộng cho vay ở nhóm ",
-                    "textStyle": {
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": "Rủi ro thấp",
-                    "textStyle": {
-                      "fontStyle": "italic",
-                      "fontSize": "16pt"
-                    }
-                  },
-                  {
-                    "value": ".",
+                    "value": "Từ chối hoặc đòi tài sản bảo đảm với tầng Rủi ro cao; trích lập 2,9M; mở rộng cho vay ở tầng Rủi ro thấp.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }

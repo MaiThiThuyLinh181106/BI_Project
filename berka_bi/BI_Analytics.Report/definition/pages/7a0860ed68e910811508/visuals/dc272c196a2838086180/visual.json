@@ -23,11 +23,11 @@
                       "Entity": "_M_RuiRo"
                     }
                   },
-                  "Property": "Tổn thất dự kiến (EL)"
+                  "Property": "Dư nợ quá hạn (nhóm D)"
                 }
               },
-              "queryRef": "_M_RuiRo.Tổn thất dự kiến (EL)",
-              "nativeQueryRef": "Tổn thất dự kiến (EL)"
+              "queryRef": "_M_RuiRo.Dư nợ quá hạn (nhóm D)",
+              "nativeQueryRef": "Dư nợ quá hạn (nhóm D)"
             }
           ]
         }
@@ -42,7 +42,7 @@
                     "Entity": "_M_RuiRo"
                   }
                 },
-                "Property": "Tổn thất dự kiến (EL)"
+                "Property": "Dư nợ quá hạn (nhóm D)"
               }
             },
             "direction": "Descending"
@@ -91,6 +91,19 @@
             }
           }
         }
+      ],
+      "wordWrap": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -100,7 +113,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tổn thất dự kiến (EL)'"
+                  "Value": "'Dư nợ quá hạn'"
                 }
               }
             },

@@ -30,32 +30,35 @@
               {
                 "textRuns": [
                   {
-                    "value": "• Dùng mô hình chấm điểm hành vi trước khi vay (Trang 7).",
+                    "value": "Thay quy tắc số ngày mở TK bằng mô hình (Trang 7–8).",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
               },
               {
                 "textRuns": [
                   {
-                    "value": " • Trích lập dự phòng khoảng 7M; xử lý sớm 45 khoản quá hạn.",
+                    "value": "Trích lập 2,9M theo tổn thất dự kiến (1,2M cho nhóm D).",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
               },
               {
                 "textRuns": [
                   {
-                    "value": " • Rà soát điều kiện cho vay tại north Moravia.",
+                    "value": "Ưu tiên thu hồi nhóm D; rà soát cho vay north Moravia.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
               }
             ]
           }

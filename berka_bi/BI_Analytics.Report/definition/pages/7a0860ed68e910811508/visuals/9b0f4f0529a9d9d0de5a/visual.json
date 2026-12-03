@@ -100,7 +100,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Tổng dư nợ xấu'"
+                  "Value": "'Giải ngân nợ xấu (B+D)'"
                 }
               }
             },

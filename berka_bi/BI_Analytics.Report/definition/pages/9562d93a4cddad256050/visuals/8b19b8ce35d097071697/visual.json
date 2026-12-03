@@ -30,22 +30,35 @@
               {
                 "textRuns": [
                   {
-                    "value": "• Mở rộng cho vay cho khách tiền gửi hiện hữu, nhưng chỉ với nhóm có điểm rủi ro thấp theo mô hình ở Trang 7 (NPL hiện 15,1%, Trang 6).",
+                    "value": "Cho vay khách hiện hữu ở tầng rủi ro thấp (Trang 7), mục tiêu thâm nhập 20%.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
               },
               {
                 "textRuns": [
                   {
-                    "value": "• Kiểm tra NPL theo kỳ hạn trước khi điều chỉnh cơ cấu; nếu kỳ hạn dài rủi ro cao hơn, ưu tiên gói 12–24 tháng.",
+                    "value": "Khách mới/rủi ro trung bình: khoản vay đầu tiên 12 tháng, trả tốt mới cho kỳ hạn dài.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
                   }
-                ]
+                ],
+                "listType": "bullet"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Không cần cắt kỳ hạn 48–60 tháng: rủi ro không cao hơn 24–36 tháng.",
+                    "textStyle": {
+                      "fontSize": "16pt"
+                    }
+                  }
+                ],
+                "listType": "bullet"
               }
             ]
           }

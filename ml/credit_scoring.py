@@ -233,6 +233,8 @@ for k in range(k_folds):
     folds.append((train_idx, test_idx))
 
 lr_aucs, dt_aucs = [], []
+# Lưu điểm out-of-fold: mỗi khoản vay được chấm bởi mô hình KHÔNG được huấn luyện trên nó
+oof_lr = np.zeros(len(y))
 lr_recalls, dt_recalls = [], []
 
 for train_idx, test_idx in folds:
@@ -243,6 +245,7 @@ for train_idx, test_idx in folds:
     lr = LogisticRegressionPure(lr=0.08, epochs=350, l2=0.02)
     lr.fit(X_train, y_train)
     p_lr = lr.predict_proba(X_test)
+    oof_lr[test_idx] = p_lr
     lr_aucs.append(compute_auc(y_test, p_lr))
     lr_recalls.append(np.sum((p_lr >= 0.5) & (y_test == 1)) / np.sum(y_test == 1))
     
@@ -262,7 +265,9 @@ print("="*50)
 # 7. HUẤN LUYỆN TOÀN BỘ VÀ XUẤT ĐIỂM PD (Dùng Logistic Regression làm mô hình chốt vì AUC cao & ổn định)
 final_model = LogisticRegressionPure(lr=0.08, epochs=400, l2=0.02)
 final_model.fit(X_norm, y)
-pd_scores = final_model.predict_proba(X_norm)
+# Mô hình cuối (huấn luyện trên toàn bộ dữ liệu) chỉ dùng để xem trọng số đặc trưng và chấm khoản vay MỚI.
+# Điểm xuất ra Power BI dùng điểm out-of-fold để kết quả đánh giá chính sách không bị lạc quan (overfitting).
+pd_scores = oof_lr
 # Hiệu chỉnh PD về tỷ lệ vỡ nợ thật (bỏ ảnh hưởng của class weight)
 ratio = y.sum() / (len(y) - y.sum())
 odds = pd_scores / (1 - pd_scores) * ratio
