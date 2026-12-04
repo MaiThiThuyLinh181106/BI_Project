@@ -91,11 +91,6 @@ feature_cols = [
 X_raw = df[feature_cols].values
 y = df['Default'].values
 
-# Chuẩn hóa Z-score
-X_mean = np.mean(X_raw, axis=0)
-X_std = np.std(X_raw, axis=0) + 1e-8
-X_norm = (X_raw - X_mean) / X_std
-
 # Hàm tính AUC-ROC chính xác bằng Wilcoxon rank-sum
 def compute_auc(y_true, y_scores):
     pos = y_scores[y_true == 1]
@@ -236,10 +231,21 @@ lr_aucs, dt_aucs = [], []
 # Lưu điểm out-of-fold: mỗi khoản vay được chấm bởi mô hình KHÔNG được huấn luyện trên nó
 oof_lr = np.zeros(len(y))
 lr_recalls, dt_recalls = [], []
+lr_precisions, dt_precisions = [], []
+
+def compute_precision(y_true, y_pred_proba, threshold=0.5):
+    pred = (y_pred_proba >= threshold)
+    tp = np.sum(pred & (y_true == 1))
+    fp = np.sum(pred & (y_true == 0))
+    return tp / (tp + fp) if (tp + fp) > 0 else 0.0
 
 for train_idx, test_idx in folds:
-    X_train, y_train = X_norm[train_idx], y[train_idx]
-    X_test, y_test = X_norm[test_idx], y[test_idx]
+    # Chuẩn hóa Z-score bên trong từng fold để tránh rò rỉ dữ liệu tiền xử lý
+    fold_mean = np.mean(X_raw[train_idx], axis=0)
+    fold_std = np.std(X_raw[train_idx], axis=0) + 1e-8
+    X_train = (X_raw[train_idx] - fold_mean) / fold_std
+    X_test = (X_raw[test_idx] - fold_mean) / fold_std
+    y_train, y_test = y[train_idx], y[test_idx]
     
     # Train Logistic Regression
     lr = LogisticRegressionPure(lr=0.08, epochs=350, l2=0.02)
@@ -248,6 +254,7 @@ for train_idx, test_idx in folds:
     oof_lr[test_idx] = p_lr
     lr_aucs.append(compute_auc(y_test, p_lr))
     lr_recalls.append(np.sum((p_lr >= 0.5) & (y_test == 1)) / np.sum(y_test == 1))
+    lr_precisions.append(compute_precision(y_test, p_lr))
     
     # Train Decision Tree
     dt = DecisionTreePure(max_depth=4, min_samples_split=15)
@@ -255,16 +262,20 @@ for train_idx, test_idx in folds:
     p_dt = dt.predict_proba(X_test)
     dt_aucs.append(compute_auc(y_test, p_dt))
     dt_recalls.append(np.sum((p_dt >= 0.5) & (y_test == 1)) / np.sum(y_test == 1))
+    dt_precisions.append(compute_precision(y_test, p_dt))
 
 print("\n" + "="*50)
 print("KẾT QUẢ ĐÁNH GIÁ MÔ HÌNH (5-Fold Stratified Cross-Validation):")
-print(f"1. Logistic Regression: AUC = {np.mean(lr_aucs):.4f} (±{np.std(lr_aucs):.4f}) | Recall = {np.mean(lr_recalls)*100:.1f}%")
-print(f"2. Decision Tree      : AUC = {np.mean(dt_aucs):.4f} (±{np.std(dt_aucs):.4f}) | Recall = {np.mean(dt_recalls)*100:.1f}%")
+print(f"1. Logistic Regression: AUC = {np.mean(lr_aucs):.4f} (±{np.std(lr_aucs):.4f}) | Recall = {np.mean(lr_recalls)*100:.1f}% | Precision = {np.mean(lr_precisions)*100:.1f}%")
+print(f"2. Decision Tree      : AUC = {np.mean(dt_aucs):.4f} (±{np.std(dt_aucs):.4f}) | Recall = {np.mean(dt_recalls)*100:.1f}% | Precision = {np.mean(dt_precisions)*100:.1f}%")
 print("="*50)
 
 # 7. HUẤN LUYỆN TOÀN BỘ VÀ XUẤT ĐIỂM PD (Dùng Logistic Regression làm mô hình chốt vì AUC cao & ổn định)
+X_mean_full = np.mean(X_raw, axis=0)
+X_std_full = np.std(X_raw, axis=0) + 1e-8
+X_norm_full = (X_raw - X_mean_full) / X_std_full
 final_model = LogisticRegressionPure(lr=0.08, epochs=400, l2=0.02)
-final_model.fit(X_norm, y)
+final_model.fit(X_norm_full, y)
 # Mô hình cuối (huấn luyện trên toàn bộ dữ liệu) chỉ dùng để xem trọng số đặc trưng và chấm khoản vay MỚI.
 # Điểm xuất ra Power BI dùng điểm out-of-fold để kết quả đánh giá chính sách không bị lạc quan (overfitting).
 pd_scores = oof_lr
@@ -339,7 +350,8 @@ for val in y_sorted:
     fpr_list.append(fp / total_n)
     tpr_list.append(tp / total_p)
 
-ax[0].plot(fpr_list, tpr_list, color='darkorange', lw=2, label=f'Logistic Regression (AUC = {np.mean(lr_aucs):.3f})')
+oof_auc = compute_auc(y, pd_scores)
+ax[0].plot(fpr_list, tpr_list, color='darkorange', lw=2, label=f'Logistic Regression (OOF AUC = {oof_auc:.3f} | 5-Fold Mean = {np.mean(lr_aucs):.3f})')
 ax[0].plot([0, 1], [0, 1], color='navy', lw=1.5, linestyle='--', label='Random Guess (AUC = 0.500)')
 ax[0].set_xlim([0.0, 1.0])
 ax[0].set_ylim([0.0, 1.05])
