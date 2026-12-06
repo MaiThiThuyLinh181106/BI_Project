@@ -314,6 +314,7 @@ output_cols = ['loan_id', 'account_id', 'LoanAmount', 'LoanDuration', 'MonthlyPa
 
 out_csv = 'data/berka/ml_loan_credit_scoring.csv'
 df[output_cols].to_csv(out_csv, index=False, encoding='utf-8-sig')
+df[output_cols].to_csv('ml/ml_loan_credit_scoring.csv', index=False, encoding='utf-8-sig')  # bản sao kèm thư mục ml khi nộp
 print(f"\nĐã xuất file kết quả: {out_csv} ({len(df)} dòng).")
 
 # Tóm tắt phân loại rủi ro

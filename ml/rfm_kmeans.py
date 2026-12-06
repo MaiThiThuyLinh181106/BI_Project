@@ -126,4 +126,5 @@ df['AvgBalance'] = df['AvgBalance'].round(2)
 
 output_path = 'data/berka/ml_customer_segments.csv'
 df.to_csv(output_path, index=False, encoding='utf-8-sig')
+df.to_csv('ml/ml_customer_segments.csv', index=False, encoding='utf-8-sig')  # bản sao kèm thư mục ml khi nộp
 print(f"\nĐã xuất file kết quả tại: {output_path} ({len(df):,} dòng)")
