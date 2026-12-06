@@ -10,7 +10,7 @@
     "tabOrder": 1000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "lineClusteredColumnComboChart",
     "query": {
       "queryState": {
         "Category": {
@@ -65,6 +65,24 @@
               },
               "queryRef": "_M_RuiRo.Tổng giải ngân",
               "nativeQueryRef": "Tổng giải ngân"
+            }
+          ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_M_RuiRo"
+                    }
+                  },
+                  "Property": "Tỷ lệ nợ xấu (NPL)"
+                }
+              },
+              "queryRef": "_M_RuiRo.Tỷ lệ nợ xấu (NPL)",
+              "nativeQueryRef": "Tỷ lệ nợ xấu (NPL)"
             }
           ]
         }
@@ -123,7 +141,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cơ cấu danh mục theo thời hạn vay (Tháng)'"
+                  "Value": "'Giải ngân và NPL theo kỳ hạn vay'"
                 }
               }
             },
