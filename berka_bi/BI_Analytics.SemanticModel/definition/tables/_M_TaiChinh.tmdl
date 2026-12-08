@@ -424,25 +424,151 @@ table _M_TaiChinh
 		displayFolder: 4 Sản phẩm & bán chéo
 		lineageTag: 83f2416d-c058-4e9f-ab61-6b6345062cda
 
-	column Column1
-		dataType: string
-		isHidden
-		lineageTag: 6d891279-0d6b-42f9-95ce-607d21438524
-		summarizeBy: none
-		sourceColumn: Column1
+	measure 'Màu ngày cao điểm' =
+			
+			VAR d = MAX ( Dim_Date[DayOfMonth] )
+			RETURN IF ( d >= 5 && d <= 14, "#003392", "#A9C8F5" )
+		displayFolder: 2 Giao dịch
+		lineageTag: e449c2b5-6b84-43a9-b17c-34cc8164c832
 
-		changedProperty = IsHidden
+	measure 'Tỷ trọng GD ngày 5–14' =
+			
+			VAR Tong = CALCULATE ( [Số giao dịch], ALL ( Dim_Date[DayOfMonth] ) )
+			VAR Ky = CALCULATE ( [Số giao dịch], Dim_Date[DayOfMonth] >= 5, Dim_Date[DayOfMonth] <= 14 )
+			RETURN DIVIDE ( Ky, Tong )
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: 2 Giao dịch
+		lineageTag: c061b5d2-fc9f-4e44-843c-e86d739938c8
 
-		annotation SummarizationSetBy = Automatic
+	measure 'Tỷ trọng kênh trong năm' =
+			
+			DIVIDE (
+			    [Số giao dịch],
+			    CALCULATE ( [Số giao dịch], ALLSELECTED ( Dim_TransType[Channel] ) )
+			)
+		formatString: 0%;-0%;0%
+		displayFolder: 2 Giao dịch
+		lineageTag: 5a0c7946-ddac-4729-9e6f-d888c275f795
+
+	measure 'Tỷ trọng tiền mặt' =
+			
+			VAR TongKhach =
+			    CALCULATE (
+			        [Số giao dịch],
+			        Dim_TransType[Channel] IN { "Tiền mặt", "Chuyển khoản", "Thẻ" },
+			        NOT ( Dim_TransType[PurposeName] IN { "Phí sao kê", "Lãi phạt số dư âm" } )
+			    )
+			VAR TienMat =
+			    CALCULATE (
+			        [Số giao dịch],
+			        Dim_TransType[Channel] = "Tiền mặt",
+			        NOT ( Dim_TransType[PurposeName] IN { "Phí sao kê", "Lãi phạt số dư âm" } )
+			    )
+			RETURN
+			    DIVIDE ( TienMat, TongKhach )
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: 2 Giao dịch
+		lineageTag: 4bc21537-4c4c-4405-9ecb-cc2c890b37b8
+
+	measure 'Tỷ trọng thẻ' =
+			
+			VAR TongKhach =
+			    CALCULATE (
+			        [Số giao dịch],
+			        Dim_TransType[Channel] IN { "Tiền mặt", "Chuyển khoản", "Thẻ" },
+			        NOT ( Dim_TransType[PurposeName] IN { "Phí sao kê", "Lãi phạt số dư âm" } )
+			    )
+			VAR The =
+			    CALCULATE (
+			        [Số giao dịch],
+			        Dim_TransType[Channel] = "Thẻ",
+			        NOT ( Dim_TransType[PurposeName] IN { "Phí sao kê", "Lãi phạt số dư âm" } )
+			    )
+			RETURN
+			    DIVIDE ( The, TongKhach )
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: 2 Giao dịch
+		lineageTag: e41e93df-58b4-409b-b672-b29252fb2b0d
+
+	measure 'Chênh lệch số dư nhóm lương hưu' =
+			
+			VAR LH   = CALCULATE ( [Số dư bình quân / tài khoản], Dim_Account[PensionStatus] = "Nhận lương hưu" )
+			VAR Khac = CALCULATE ( [Số dư bình quân / tài khoản], Dim_Account[PensionStatus] = "Không nhận lương hưu" )
+			RETURN DIVIDE ( LH, Khac ) - 1
+		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: 3 Khách hàng & vùng
+		lineageTag: 4f1fbff2-7c2d-417f-ad54-112c0db9323d
+
+	measure 'Chênh lệch lương Prague' =
+			
+			DIVIDE (
+			    CALCULATE ( [Lương trung bình vùng], Dim_District[region] = "Prague" ),
+			    CALCULATE ( [Lương trung bình vùng], ALL ( Dim_District ) )
+			) - 1
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Khách hàng & vùng
+		lineageTag: 15e0b63d-1fb3-4f54-97c6-d84ed1a80355
+
+	measure 'Chênh lệch số dư Prague' =
+			
+			DIVIDE (
+			    CALCULATE ( [Số dư bình quân / tài khoản], Dim_District[region] = "Prague" ),
+			    CALCULATE ( [Số dư bình quân / tài khoản], ALL ( Dim_District ) )
+			) - 1
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: 3 Khách hàng & vùng
+		lineageTag: 009465ed-9945-4c85-abef-8310f1bc37b9
+
+	measure 'TK ưu tiên mời thẻ' =
+			
+			VAR Threshold = [Ngưỡng số dư cao]
+			VAR PeriodEnd = MAX ( Dim_Date[Date] )
+			VAR TKPhanKhuc =
+			    CALCULATETABLE (
+			        VALUES ( ML_CustomerSegment[account_id] ),
+			        ML_CustomerSegment[Segment_Name] IN { "Khách giá trị cao", "Giao dịch tích cực" }
+			    )
+			RETURN
+			    COALESCE (
+			        COUNTROWS (
+			            FILTER (
+			                VALUES ( Dim_Account[account_id] ),
+			                Dim_Account[account_id] IN TKPhanKhuc
+			                    && [Tổng số dư tiền gửi] >= Threshold
+			                    && CALCULATE (
+			                        COUNTROWS ( Fact_Card ),
+			                        REMOVEFILTERS ( Dim_Date ),
+			                        Fact_Card[CardIssuedDate] <= PeriodEnd
+			                    ) = 0
+			            )
+			        ),
+			        0
+			    )
+		formatString: 0
+		lineageTag: ba38c917-6cbf-4251-8838-761993130520
+
+	measure 'Tỷ lệ TK ưu tiên' = DIVIDE ( [TK ưu tiên mời thẻ], [TK số dư cao chưa có thẻ] )
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: e5011465-200b-43ba-8237-a0d8734e320b
+
+	measure 'Chênh lệch số dư có thẻ' =
+			
+			DIVIDE (
+			    CALCULATE ( [Số dư bình quân / tài khoản], Dim_Account[CardStatus] = "Có thẻ" ),
+			    CALCULATE ( [Số dư bình quân / tài khoản], Dim_Account[CardStatus] = "Chưa có thẻ" )
+			) - 1
+		formatString: 0%;-0%;0%
+		lineageTag: ef2af49a-4a34-41be-9fe0-b0abb81232f9
 
 	partition _M_TaiChinh = m
 		mode: import
 		source =
 				let
 				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
-				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
 				in
-				    #"Changed Type"
+				    #"Removed Columns"
 
 	annotation PBI_ResultType = Table
 

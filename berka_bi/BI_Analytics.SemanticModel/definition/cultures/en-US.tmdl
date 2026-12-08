@@ -10767,32 +10767,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "M_tai_chinh.column_1": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "_M_TaiChinh",
-			          "ConceptualProperty": "Column1"
-			        }
-			      },
-			      "State": "Generated",
-			      "Visibility": {
-			        "Value": "Hidden"
-			      },
-			      "Terms": [
-			        {
-			          "column 1": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Column1": {
-			            "Type": "Noun",
-			            "State": "Generated",
-			            "Weight": 0.99
-			          }
-			        }
-			      ]
-			    },
 			    "M_tai_chinh.số_giao_dịch": {
 			      "Definition": {
 			        "Binding": {
@@ -14865,9 +14839,723 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "M_tai_chinh.màu_ngày_cao_điểm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Màu ngày cao điểm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "màu ngày cao điểm": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.tỷ_trọng_GD_ngày_514": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Tỷ trọng GD ngày 5–14"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tỷ trọng GD ngày 5–14": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.tỷ_trọng_kênh_trong_năm": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Tỷ trọng kênh trong năm"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tỷ trọng kênh trong năm": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.tỷ_trọng_tiền_mặt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Tỷ trọng tiền mặt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tỷ trọng tiền mặt": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tiền mặt": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.tỷ_trọng_thẻ": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Tỷ trọng thẻ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tỷ trọng thẻ": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Thẻ": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "M_rui_ro.nợ_xấu_tránh_được_mô_hình": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_RuiRo",
+			          "ConceptualProperty": "Nợ xấu tránh được (mô hình)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nợ xấu tránh được (mô hình)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nợ xấu tránh được": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "M_rui_ro.vay_tốt_bị_bỏ_lỡ_mô_hình": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_RuiRo",
+			          "ConceptualProperty": "Vay tốt bị bỏ lỡ (mô hình)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vay tốt bị bỏ lỡ (mô hình)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "vay tốt bị bỏ lỡ": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "M_rui_ro.NPL_nếu_loại_tầng_rủi_ro_cao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_RuiRo",
+			          "ConceptualProperty": "NPL nếu loại tầng rủi ro cao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "NPL nếu loại tầng rủi ro cao": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "M_rui_ro.dư_nợ_quá_hạn_nhóm_d": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_RuiRo",
+			          "ConceptualProperty": "Dư nợ quá hạn (nhóm D)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dư nợ quá hạn (nhóm d)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dư nợ quá hạn": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.chênh_lệch_số_dư_nhóm_lương_hưu": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Chênh lệch số dư nhóm lương hưu"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "chênh lệch số dư nhóm lương hưu": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Số dư nhóm lương hưu": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.chênh_lệch_lương_prague": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Chênh lệch lương Prague"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "chênh lệch lương prague": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Lương Prague so với chung": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.chênh_lệch_số_dư_prague": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Chênh lệch số dư Prague"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "chênh lệch số dư prague": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Số dư Prague so với chung": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.TK_ưu_tiên_mời_thẻ": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "TK ưu tiên mời thẻ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "TK ưu tiên mời thẻ": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "TK ưu tiên": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.tỷ_lệ_TK_ưu_tiên": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Tỷ lệ TK ưu tiên"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tỷ lệ TK ưu tiên": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "M_tai_chinh.chênh_lệch_số_dư_có_thẻ": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Chênh lệch số dư có thẻ"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "chênh lệch số dư có thẻ": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_nhóm_lương_hưu": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.chênh_lệch_số_dư_nhóm_lương_hưu": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_nhóm_lương_hưu"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.chênh_lệch_số_dư_nhóm_lương_hưu"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_chênh_lệch_số_dư_nhóm_lương_hưu"
+			        }
+			      ]
+			    },
+			    "fact_loan_has_M_rui_ro_dư_nợ_quá_hạn_nhóm_d": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Loan"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_loan": {
+			          "Target": {
+			            "Entity": "fact_loan"
+			          }
+			        },
+			        "M_rui_ro.dư_nợ_quá_hạn_nhóm_d": {
+			          "Target": {
+			            "Entity": "M_rui_ro.dư_nợ_quá_hạn_nhóm_d"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_loan"
+			            },
+			            "Object": {
+			              "Role": "M_rui_ro.dư_nợ_quá_hạn_nhóm_d"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_loans_have_dư_nợ_quá_hạn_nhóm_d"
+			        }
+			      ]
+			    },
+			    "fact_loan_has_M_rui_ro_NPL_nếu_loại_tầng_rủi_ro_cao": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Loan"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_loan": {
+			          "Target": {
+			            "Entity": "fact_loan"
+			          }
+			        },
+			        "M_rui_ro.NPL_nếu_loại_tầng_rủi_ro_cao": {
+			          "Target": {
+			            "Entity": "M_rui_ro.NPL_nếu_loại_tầng_rủi_ro_cao"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_loan"
+			            },
+			            "Object": {
+			              "Role": "M_rui_ro.NPL_nếu_loại_tầng_rủi_ro_cao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_loans_have_NPL_nếu_loại_tầng_rủi_ro_cao"
+			        }
+			      ]
+			    },
+			    "fact_loan_has_M_rui_ro_vay_tốt_bị_bỏ_lỡ_mô_hình": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Loan"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_loan": {
+			          "Target": {
+			            "Entity": "fact_loan"
+			          }
+			        },
+			        "M_rui_ro.vay_tốt_bị_bỏ_lỡ_mô_hình": {
+			          "Target": {
+			            "Entity": "M_rui_ro.vay_tốt_bị_bỏ_lỡ_mô_hình"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_loan"
+			            },
+			            "Object": {
+			              "Role": "M_rui_ro.vay_tốt_bị_bỏ_lỡ_mô_hình"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_loans_have_vay_tốt_bị_bỏ_lỡ_mô_hình"
+			        }
+			      ]
+			    },
+			    "fact_loan_has_M_rui_ro_nợ_xấu_tránh_được_mô_hình": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Loan"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_loan": {
+			          "Target": {
+			            "Entity": "fact_loan"
+			          }
+			        },
+			        "M_rui_ro.nợ_xấu_tránh_được_mô_hình": {
+			          "Target": {
+			            "Entity": "M_rui_ro.nợ_xấu_tránh_được_mô_hình"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_loan"
+			            },
+			            "Object": {
+			              "Role": "M_rui_ro.nợ_xấu_tránh_được_mô_hình"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_loans_have_nợ_xấu_tránh_được_mô_hình"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_tỷ_trọng_thẻ": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.tỷ_trọng_thẻ": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tỷ_trọng_thẻ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tỷ_trọng_thẻ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_tỷ_trọng_thẻ"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_tỷ_trọng_tiền_mặt": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.tỷ_trọng_tiền_mặt": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tỷ_trọng_tiền_mặt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tỷ_trọng_tiền_mặt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_tỷ_trọng_tiền_mặt"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_tỷ_trọng_kênh_trong_năm": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.tỷ_trọng_kênh_trong_năm": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tỷ_trọng_kênh_trong_năm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tỷ_trọng_kênh_trong_năm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_tỷ_trọng_kênh_trong_năm"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_tỷ_trọng_GD_ngày_514": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.tỷ_trọng_GD_ngày_514": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tỷ_trọng_GD_ngày_514"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tỷ_trọng_GD_ngày_514"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_tỷ_trọng_GD_ngày_514"
+			        }
+			      ]
+			    },
+			    "dim_date_has_M_tai_chinh_màu_ngày_cao_điểm": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Date"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        },
+			        "M_tai_chinh.màu_ngày_cao_điểm": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.màu_ngày_cao_điểm"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.màu_ngày_cao_điểm"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_màu_ngày_cao_điểm"
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi_has_mục_tiêu_định_lượng": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_KhuyenNghi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_khuyen_nghi": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi"
+			          }
+			        },
+			        "dim_khuyen_nghi.mục_tiêu_định_lượng": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi.mục_tiêu_định_lượng"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_khuyen_nghi"
+			            },
+			            "Object": {
+			              "Role": "dim_khuyen_nghi.mục_tiêu_định_lượng"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_khuyen_nghis_have_mục_tiêu_định_lượngs"
+			        }
+			      ]
+			    },
+			    "dim_khuyen_nghi_has_KPI_theo_dõi": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_KhuyenNghi"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_khuyen_nghi": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi"
+			          }
+			        },
+			        "dim_khuyen_nghi.KPI_theo_dõi": {
+			          "Target": {
+			            "Entity": "dim_khuyen_nghi.KPI_theo_dõi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_khuyen_nghi"
+			            },
+			            "Object": {
+			              "Role": "dim_khuyen_nghi.KPI_theo_dõi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_khuyen_nghis_have_KPI_theo_dõis"
+			        }
+			      ]
+			    },
 			    "dim_khuyen_nghi_has_căn_cứ_cốt_lõi_insight": {
 			      "Binding": {
 			        "ConceptualEntity": "Dim_KhuyenNghi"
@@ -21658,20 +22346,20 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "dim_khuyen_nghi_has_KPI_theo_dõi": {
+			    "dim_district_has_M_tai_chinh_chênh_lệch_lương_prague": {
 			      "Binding": {
-			        "ConceptualEntity": "Dim_KhuyenNghi"
+			        "ConceptualEntity": "Dim_District"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "dim_khuyen_nghi": {
+			        "dim_district": {
 			          "Target": {
-			            "Entity": "dim_khuyen_nghi"
+			            "Entity": "dim_district"
 			          }
 			        },
-			        "dim_khuyen_nghi.KPI_theo_dõi": {
+			        "M_tai_chinh.chênh_lệch_lương_prague": {
 			          "Target": {
-			            "Entity": "dim_khuyen_nghi.KPI_theo_dõi"
+			            "Entity": "M_tai_chinh.chênh_lệch_lương_prague"
 			          }
 			        }
 			      },
@@ -21679,32 +22367,32 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "dim_khuyen_nghi"
+			              "Role": "dim_district"
 			            },
 			            "Object": {
-			              "Role": "dim_khuyen_nghi.KPI_theo_dõi"
+			              "Role": "M_tai_chinh.chênh_lệch_lương_prague"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "dim_khuyen_nghis_have_KPI_theo_dõis"
+			          "ID": "dim_districts_have_chênh_lệch_lương_prague"
 			        }
 			      ]
 			    },
-			    "dim_khuyen_nghi_has_mục_tiêu_định_lượng": {
+			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_prague": {
 			      "Binding": {
-			        "ConceptualEntity": "Dim_KhuyenNghi"
+			        "ConceptualEntity": "Fact_Transaction"
 			      },
 			      "State": "Generated",
 			      "Roles": {
-			        "dim_khuyen_nghi": {
+			        "fact_transaction": {
 			          "Target": {
-			            "Entity": "dim_khuyen_nghi"
+			            "Entity": "fact_transaction"
 			          }
 			        },
-			        "dim_khuyen_nghi.mục_tiêu_định_lượng": {
+			        "M_tai_chinh.chênh_lệch_số_dư_prague": {
 			          "Target": {
-			            "Entity": "dim_khuyen_nghi.mục_tiêu_định_lượng"
+			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_prague"
 			          }
 			        }
 			      },
@@ -21712,15 +22400,114 @@ cultureInfo en-US
 			        {
 			          "Attribute": {
 			            "Subject": {
-			              "Role": "dim_khuyen_nghi"
+			              "Role": "fact_transaction"
 			            },
 			            "Object": {
-			              "Role": "dim_khuyen_nghi.mục_tiêu_định_lượng"
+			              "Role": "M_tai_chinh.chênh_lệch_số_dư_prague"
 			            }
 			          },
 			          "State": "Generated",
 			          "Weight": 0.99,
-			          "ID": "dim_khuyen_nghis_have_mục_tiêu_định_lượngs"
+			          "ID": "fact_transactions_have_chênh_lệch_số_dư_prague"
+			        }
+			      ]
+			    },
+			    "dim_account_has_M_tai_chinh_TK_ưu_tiên_mời_thẻ": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Account"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        },
+			        "M_tai_chinh.TK_ưu_tiên_mời_thẻ": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.TK_ưu_tiên_mời_thẻ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.TK_ưu_tiên_mời_thẻ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_TK_ưu_tiên_mời_thẻ"
+			        }
+			      ]
+			    },
+			    "dim_account_has_M_tai_chinh_tỷ_lệ_TK_ưu_tiên": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Account"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        },
+			        "M_tai_chinh.tỷ_lệ_TK_ưu_tiên": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tỷ_lệ_TK_ưu_tiên"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tỷ_lệ_TK_ưu_tiên"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_tỷ_lệ_TK_ưu_tiên"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_có_thẻ": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.chênh_lệch_số_dư_có_thẻ": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_có_thẻ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.chênh_lệch_số_dư_có_thẻ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_chênh_lệch_số_dư_có_thẻ"
 			        }
 			      ]
 			    },

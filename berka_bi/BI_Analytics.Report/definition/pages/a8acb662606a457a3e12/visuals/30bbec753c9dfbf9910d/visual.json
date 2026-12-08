@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
-  "name": "e5eadb8311dd467adaa3",
+  "name": "30bbec753c9dfbf9910d",
   "position": {
-    "x": 1458.3829787234042,
-    "y": 98.042553191489361,
-    "z": 1000,
+    "x": 1256.2095621198537,
+    "y": 97.146872803935352,
+    "z": 19000,
     "height": 120,
-    "width": 400,
-    "tabOrder": 1000
+    "width": 270,
+    "tabOrder": 19000
   },
   "visual": {
     "visualType": "card",
@@ -23,11 +23,11 @@
                       "Entity": "_M_TaiChinh"
                     }
                   },
-                  "Property": "Số lệnh chi định kỳ"
+                  "Property": "Tỷ lệ TK ưu tiên"
                 }
               },
-              "queryRef": "_M_TaiChinh.Số lệnh chi định kỳ",
-              "nativeQueryRef": "Số lệnh chi định kỳ"
+              "queryRef": "_M_TaiChinh.Tỷ lệ TK ưu tiên",
+              "nativeQueryRef": "Tỷ lệ TK ưu tiên"
             }
           ]
         }
@@ -42,7 +42,7 @@
                     "Entity": "_M_TaiChinh"
                   }
                 },
-                "Property": "Số lệnh chi định kỳ"
+                "Property": "Tỷ lệ TK ưu tiên"
               }
             },
             "direction": "Descending"
@@ -68,13 +68,6 @@
       "labels": [
         {
           "properties": {
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "32D"
-                }
-              }
-            },
             "fontFamily": {
               "expr": {
                 "Literal": {
@@ -86,6 +79,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "30D"
                 }
               }
             }
@@ -100,7 +100,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'\tSố lệnh chi định kỳ'"
+                  "Value": "'Tỷ lệ TK ưu tiên'"
                 }
               }
             },
@@ -111,17 +111,17 @@
                 }
               }
             },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "15D"
-                }
-              }
-            },
             "fontFamily": {
               "expr": {
                 "Literal": {
                   "Value": "'''Segoe UI Semibold'', wf_segoe-ui_semibold, helvetica, arial, sans-serif'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "15D"
                 }
               }
             }
@@ -148,9 +148,8 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 9,
-                      "Percent": 0.6
+                    "Literal": {
+                      "Value": "'#F6C3E4'"
                     }
                   }
                 }
