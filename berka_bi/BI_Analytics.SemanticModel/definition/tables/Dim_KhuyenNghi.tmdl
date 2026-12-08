@@ -53,9 +53,9 @@ table Dim_KhuyenNghi
 				    "KPI theo dõi", STRING,
 				    "Mục tiêu định lượng", STRING,
 				    {
-				    { 1, "Cho vay chọn lọc tầng rủi ro thấp", "LDR 23,6% (~150M chưa cho vay); nhóm Giá trị cao × Rủi ro thấp: 175 khoản, NPL 1,4%", "LDR, NPL", "LDR 35% sau 1 năm, 50% sau 3 năm; NPL mới ≤ 3%" },
-				    { 2, "Duyệt vay theo mô hình thay quy tắc số ngày mở TK", "Mô hình: NPL 15,1% → 5,1%, tránh 51 khoản xấu. Quy tắc 210 ngày: chỉ tránh 19, NPL 14,7%", "NPL, Số khoản rủi ro cao", "NPL ≤ 5% sau 1 năm" },
-				    { 3, "Xử lý 45 khoản nhóm D, trích lập theo EL", "Nhóm D còn dư nợ 5,9M; EL 2,9M, 78% từ tầng rủi ro cao", "Tỷ lệ quá hạn, EL mô hình", "Trích lập 2,9M; thu hồi ≥ 40% nhóm D" },
+				    { 1, "Cho vay chọn lọc tầng rủi ro thấp", "LDR 23,6% (~150M chưa cho vay); nhóm Giá trị cao × Rủi ro thấp: 204 khoản, NPL 2,62%", "LDR, NPL", "LDR 35% sau 1 năm, 50% sau 3 năm; NPL mới ≤ 3%" },
+				    { 2, "Duyệt vay theo mô hình thay quy tắc số ngày mở TK", "Mô hình:NPL 15,09% -> 4,56%, tránh 54 khoản xấu. Quy tắc 210 ngày: chỉ tránh 19, NPL 14,7%", "NPL, Số khoản rủi ro cao", "NPL ≤ 5% sau 1 năm" },
+				    { 3, "Xử lý 45 khoản nhóm D, trích lập theo EL", "Nhóm D còn dư nợ 5,9M; EL 3,16M, 81,2% từ tầng rủi ro cao", "Tỷ lệ quá hạn, EL mô hình", "Trích lập 3,2M; thu hồi ≥ 40% nhóm D" },
 				    { 4, "Mở thẻ cho khách số dư cao", "641 TK chưa có thẻ, 93% thuộc 2 phân khúc giá trị nhất", "Tỷ lệ TK có thẻ, Thu nhập phí", "224 thẻ mới, tỷ lệ có thẻ ~25%" },
 				    { 5, "Tiết kiệm tự động cho khách lương hưu", "16,4% TK nhận lương hưu, số dư thấp hơn ~38%", "Số dư BQ nhóm lương hưu", "+20% sau 1 năm" },
 				    { 6, "Giữ tiền gửi khách thu nhập cao ở Prague", "Lương cao hơn ~1/3, số dư BQ/TK chỉ cao hơn 2,6%", "Số dư BQ/TK theo vùng", "Cao hơn mức chung 15% sau 2 năm" }
