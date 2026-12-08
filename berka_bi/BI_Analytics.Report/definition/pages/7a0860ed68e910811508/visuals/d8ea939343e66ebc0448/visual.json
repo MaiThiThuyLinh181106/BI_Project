@@ -41,17 +41,6 @@
               {
                 "textRuns": [
                   {
-                    "value": "Trích lập 2,9M theo tổn thất dự kiến (1,2M cho nhóm D).",
-                    "textStyle": {
-                      "fontSize": "16pt"
-                    }
-                  }
-                ],
-                "listType": "bullet"
-              },
-              {
-                "textRuns": [
-                  {
                     "value": "Ưu tiên thu hồi nhóm D; rà soát cho vay north Moravia.",
                     "textStyle": {
                       "fontSize": "16pt"
