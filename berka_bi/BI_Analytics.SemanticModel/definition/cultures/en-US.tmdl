@@ -14977,9 +14977,591 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "M_tai_chinh.tiền_gửi_chưa_cho_vay": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_M_TaiChinh",
+			          "ConceptualProperty": "Tiền gửi chưa cho vay"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tiền gửi chưa cho vay": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fact_card_has_dim_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Card"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_card": {
+			          "Target": {
+			            "Entity": "fact_card"
+			          }
+			        },
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_card"
+			            },
+			            "Object": {
+			              "Role": "dim_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_cards_have_dim_dates"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "fact_card"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_fact_cards"
+			        }
+			      ]
+			    },
+			    "fact_card_has_dim_card_type": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Card"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_card": {
+			          "Target": {
+			            "Entity": "fact_card"
+			          }
+			        },
+			        "dim_card_type": {
+			          "Target": {
+			            "Entity": "dim_card_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_card"
+			            },
+			            "Object": {
+			              "Role": "dim_card_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_cards_have_dim_card_types"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_card_type"
+			            },
+			            "Object": {
+			              "Role": "fact_card"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_card_types_have_fact_cards"
+			        }
+			      ]
+			    },
+			    "fact_card_has_bridge_disp": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Card"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_card": {
+			          "Target": {
+			            "Entity": "fact_card"
+			          }
+			        },
+			        "bridge_disp": {
+			          "Target": {
+			            "Entity": "bridge_disp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_card"
+			            },
+			            "Object": {
+			              "Role": "bridge_disp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_cards_have_bridge_disps"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "bridge_disp"
+			            },
+			            "Object": {
+			              "Role": "fact_card"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "bridge_disps_have_fact_cards"
+			        }
+			      ]
+			    },
+			    "dim_account_has_ML_customer_segment": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Account"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        },
+			        "ML_customer_segment": {
+			          "Target": {
+			            "Entity": "ML_customer_segment"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "ML_customer_segment"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_ML_customer_segments"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "ML_customer_segment"
+			            },
+			            "Object": {
+			              "Role": "dim_account"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ML_customer_segments_have_dim_accounts"
+			        }
+			      ]
+			    },
+			    "dim_account_has_dim_district": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Account"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        },
+			        "dim_district": {
+			          "Target": {
+			            "Entity": "dim_district"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "dim_district"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_dim_districts"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_district"
+			            },
+			            "Object": {
+			              "Role": "dim_account"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_districts_have_dim_accounts"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_dim_trans_type": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "dim_trans_type": {
+			          "Target": {
+			            "Entity": "dim_trans_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "dim_trans_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_dim_trans_types"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_trans_type"
+			            },
+			            "Object": {
+			              "Role": "fact_transaction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_trans_types_have_fact_transactions"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_dim_date": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "dim_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_dim_dates"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "fact_transaction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_fact_transactions"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_dim_account": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "dim_account"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_dim_accounts"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "fact_transaction"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_fact_transactions"
+			        }
+			      ]
+			    },
+			    "M_tai_chinh_has_tiền_gửi_chưa_cho_vay": {
+			      "Binding": {
+			        "ConceptualEntity": "_M_TaiChinh"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "M_tai_chinh": {
+			          "Target": {
+			            "Entity": "M_tai_chinh"
+			          }
+			        },
+			        "M_tai_chinh.tiền_gửi_chưa_cho_vay": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tiền_gửi_chưa_cho_vay"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "M_tai_chinh"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tiền_gửi_chưa_cho_vay"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "M_tai_chinhs_have_tiền_gửi_chưa_cho_vay"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_có_thẻ": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.chênh_lệch_số_dư_có_thẻ": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_có_thẻ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.chênh_lệch_số_dư_có_thẻ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_chênh_lệch_số_dư_có_thẻ"
+			        }
+			      ]
+			    },
+			    "dim_account_has_M_tai_chinh_tỷ_lệ_TK_ưu_tiên": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Account"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        },
+			        "M_tai_chinh.tỷ_lệ_TK_ưu_tiên": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.tỷ_lệ_TK_ưu_tiên"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.tỷ_lệ_TK_ưu_tiên"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_tỷ_lệ_TK_ưu_tiên"
+			        }
+			      ]
+			    },
+			    "dim_account_has_M_tai_chinh_TK_ưu_tiên_mời_thẻ": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_Account"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_account": {
+			          "Target": {
+			            "Entity": "dim_account"
+			          }
+			        },
+			        "M_tai_chinh.TK_ưu_tiên_mời_thẻ": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.TK_ưu_tiên_mời_thẻ"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_account"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.TK_ưu_tiên_mời_thẻ"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_accounts_have_TK_ưu_tiên_mời_thẻ"
+			        }
+			      ]
+			    },
+			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_prague": {
+			      "Binding": {
+			        "ConceptualEntity": "Fact_Transaction"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_transaction": {
+			          "Target": {
+			            "Entity": "fact_transaction"
+			          }
+			        },
+			        "M_tai_chinh.chênh_lệch_số_dư_prague": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_prague"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_transaction"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.chênh_lệch_số_dư_prague"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_transactions_have_chênh_lệch_số_dư_prague"
+			        }
+			      ]
+			    },
+			    "dim_district_has_M_tai_chinh_chênh_lệch_lương_prague": {
+			      "Binding": {
+			        "ConceptualEntity": "Dim_District"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_district": {
+			          "Target": {
+			            "Entity": "dim_district"
+			          }
+			        },
+			        "M_tai_chinh.chênh_lệch_lương_prague": {
+			          "Target": {
+			            "Entity": "M_tai_chinh.chênh_lệch_lương_prague"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_district"
+			            },
+			            "Object": {
+			              "Role": "M_tai_chinh.chênh_lệch_lương_prague"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_districts_have_chênh_lệch_lương_prague"
+			        }
+			      ]
+			    },
 			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_nhóm_lương_hưu": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Transaction"
@@ -16600,72 +17182,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "dim_district_has_M_rui_ro_tiêu_đề_xu_hướng_NPL": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_District"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_district": {
-			          "Target": {
-			            "Entity": "dim_district"
-			          }
-			        },
-			        "M_rui_ro.tiêu_đề_xu_hướng_NPL": {
-			          "Target": {
-			            "Entity": "M_rui_ro.tiêu_đề_xu_hướng_NPL"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_district"
-			            },
-			            "Object": {
-			              "Role": "M_rui_ro.tiêu_đề_xu_hướng_NPL"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_districts_have_tiêu_đề_xu_hướng_NPL"
-			        }
-			      ]
-			    },
-			    "fact_loan_has_M_rui_ro_tổn_thất_dự_kiến_EL": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Loan"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_loan": {
-			          "Target": {
-			            "Entity": "fact_loan"
-			          }
-			        },
-			        "M_rui_ro.tổn_thất_dự_kiến_EL": {
-			          "Target": {
-			            "Entity": "M_rui_ro.tổn_thất_dự_kiến_EL"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_loan"
-			            },
-			            "Object": {
-			              "Role": "M_rui_ro.tổn_thất_dự_kiến_EL"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_loans_have_tổn_thất_dự_kiến_EL"
-			        }
-			      ]
-			    },
 			    "fact_loan_has_M_rui_ro_tỷ_lệ_quá_hạn_HĐ_đang_chạy": {
 			      "Binding": {
 			        "ConceptualEntity": "Fact_Loan"
@@ -16795,105 +17311,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_loans_have_tổng_dư_nợ_xấu"
-			        }
-			      ]
-			    },
-			    "dim_district_has_M_rui_ro_tiêu_đề_quy_mô_giải_ngân": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_District"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_district": {
-			          "Target": {
-			            "Entity": "dim_district"
-			          }
-			        },
-			        "M_rui_ro.tiêu_đề_quy_mô_giải_ngân": {
-			          "Target": {
-			            "Entity": "M_rui_ro.tiêu_đề_quy_mô_giải_ngân"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_district"
-			            },
-			            "Object": {
-			              "Role": "M_rui_ro.tiêu_đề_quy_mô_giải_ngân"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_districts_have_tiêu_đề_quy_mô_giải_ngân"
-			        }
-			      ]
-			    },
-			    "dim_date_has_M_rui_ro_tiêu_đề_quy_mô_giải_ngân": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Date"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        },
-			        "M_rui_ro.tiêu_đề_quy_mô_giải_ngân": {
-			          "Target": {
-			            "Entity": "M_rui_ro.tiêu_đề_quy_mô_giải_ngân"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "M_rui_ro.tiêu_đề_quy_mô_giải_ngân"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_tiêu_đề_quy_mô_giải_ngân"
-			        }
-			      ]
-			    },
-			    "fact_loan_has_M_rui_ro_dư_nợ_ước_tính": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Loan"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_loan": {
-			          "Target": {
-			            "Entity": "fact_loan"
-			          }
-			        },
-			        "M_rui_ro.dư_nợ_ước_tính": {
-			          "Target": {
-			            "Entity": "M_rui_ro.dư_nợ_ước_tính"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_loan"
-			            },
-			            "Object": {
-			              "Role": "M_rui_ro.dư_nợ_ước_tính"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_loans_have_dư_nợ_ước_tính"
 			        }
 			      ]
 			    },
@@ -18544,204 +18961,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_transactions_have_số_tài_khoản_cuối_kỳ"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_M_tai_chinh_dòng_tiền_ròng_YTD": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "M_tai_chinh.dòng_tiền_ròng_YTD": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.dòng_tiền_ròng_YTD"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.dòng_tiền_ròng_YTD"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_dòng_tiền_ròng_YTD"
-			        }
-			      ]
-			    },
-			    "dim_date_has_M_tai_chinh_dòng_tiền_ròng_YTD": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Date"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        },
-			        "M_tai_chinh.dòng_tiền_ròng_YTD": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.dòng_tiền_ròng_YTD"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.dòng_tiền_ròng_YTD"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_dòng_tiền_ròng_YTD"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_M_tai_chinh_tiền_vào_YTD": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "M_tai_chinh.tiền_vào_YTD": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.tiền_vào_YTD"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.tiền_vào_YTD"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_tiền_vào_YTD"
-			        }
-			      ]
-			    },
-			    "dim_date_has_M_tai_chinh_tiền_vào_YTD": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Date"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        },
-			        "M_tai_chinh.tiền_vào_YTD": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.tiền_vào_YTD"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.tiền_vào_YTD"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_tiền_vào_YTD"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_M_tai_chinh_tăng_trưởng_tiền_vào_MoM_": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "M_tai_chinh.tăng_trưởng_tiền_vào_MoM_": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.tăng_trưởng_tiền_vào_MoM_"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.tăng_trưởng_tiền_vào_MoM_"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_tăng_trưởng_tiền_vào_MoM_"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_M_tai_chinh_tiền_vào_tháng_trước": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "M_tai_chinh.tiền_vào_tháng_trước": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.tiền_vào_tháng_trước"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.tiền_vào_tháng_trước"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_tiền_vào_tháng_trước"
 			        }
 			      ]
 			    },
@@ -22163,539 +22382,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.9,
 			          "ID": "dim_accounts_are_opened_on_account_open_dates"
-			        }
-			      ]
-			    },
-			    "dim_district_has_M_tai_chinh_chênh_lệch_lương_prague": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_District"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_district": {
-			          "Target": {
-			            "Entity": "dim_district"
-			          }
-			        },
-			        "M_tai_chinh.chênh_lệch_lương_prague": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.chênh_lệch_lương_prague"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_district"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.chênh_lệch_lương_prague"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_districts_have_chênh_lệch_lương_prague"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_prague": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "M_tai_chinh.chênh_lệch_số_dư_prague": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_prague"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.chênh_lệch_số_dư_prague"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_chênh_lệch_số_dư_prague"
-			        }
-			      ]
-			    },
-			    "dim_account_has_M_tai_chinh_TK_ưu_tiên_mời_thẻ": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Account"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_account": {
-			          "Target": {
-			            "Entity": "dim_account"
-			          }
-			        },
-			        "M_tai_chinh.TK_ưu_tiên_mời_thẻ": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.TK_ưu_tiên_mời_thẻ"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_account"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.TK_ưu_tiên_mời_thẻ"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_accounts_have_TK_ưu_tiên_mời_thẻ"
-			        }
-			      ]
-			    },
-			    "dim_account_has_M_tai_chinh_tỷ_lệ_TK_ưu_tiên": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Account"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_account": {
-			          "Target": {
-			            "Entity": "dim_account"
-			          }
-			        },
-			        "M_tai_chinh.tỷ_lệ_TK_ưu_tiên": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.tỷ_lệ_TK_ưu_tiên"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_account"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.tỷ_lệ_TK_ưu_tiên"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_accounts_have_tỷ_lệ_TK_ưu_tiên"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_M_tai_chinh_chênh_lệch_số_dư_có_thẻ": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "M_tai_chinh.chênh_lệch_số_dư_có_thẻ": {
-			          "Target": {
-			            "Entity": "M_tai_chinh.chênh_lệch_số_dư_có_thẻ"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "M_tai_chinh.chênh_lệch_số_dư_có_thẻ"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_chênh_lệch_số_dư_có_thẻ"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_dim_account": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "dim_account": {
-			          "Target": {
-			            "Entity": "dim_account"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "dim_account"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_dim_accounts"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_account"
-			            },
-			            "Object": {
-			              "Role": "fact_transaction"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_accounts_have_fact_transactions"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_dim_date": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "dim_date"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_dim_dates"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "fact_transaction"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_fact_transactions"
-			        }
-			      ]
-			    },
-			    "fact_transaction_has_dim_trans_type": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Transaction"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_transaction": {
-			          "Target": {
-			            "Entity": "fact_transaction"
-			          }
-			        },
-			        "dim_trans_type": {
-			          "Target": {
-			            "Entity": "dim_trans_type"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_transaction"
-			            },
-			            "Object": {
-			              "Role": "dim_trans_type"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_transactions_have_dim_trans_types"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_trans_type"
-			            },
-			            "Object": {
-			              "Role": "fact_transaction"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_trans_types_have_fact_transactions"
-			        }
-			      ]
-			    },
-			    "dim_account_has_dim_district": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Account"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_account": {
-			          "Target": {
-			            "Entity": "dim_account"
-			          }
-			        },
-			        "dim_district": {
-			          "Target": {
-			            "Entity": "dim_district"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_account"
-			            },
-			            "Object": {
-			              "Role": "dim_district"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_accounts_have_dim_districts"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_district"
-			            },
-			            "Object": {
-			              "Role": "dim_account"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_districts_have_dim_accounts"
-			        }
-			      ]
-			    },
-			    "dim_account_has_ML_customer_segment": {
-			      "Binding": {
-			        "ConceptualEntity": "Dim_Account"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_account": {
-			          "Target": {
-			            "Entity": "dim_account"
-			          }
-			        },
-			        "ML_customer_segment": {
-			          "Target": {
-			            "Entity": "ML_customer_segment"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_account"
-			            },
-			            "Object": {
-			              "Role": "ML_customer_segment"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_accounts_have_ML_customer_segments"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "ML_customer_segment"
-			            },
-			            "Object": {
-			              "Role": "dim_account"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "ML_customer_segments_have_dim_accounts"
-			        }
-			      ]
-			    },
-			    "fact_card_has_bridge_disp": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Card"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_card": {
-			          "Target": {
-			            "Entity": "fact_card"
-			          }
-			        },
-			        "bridge_disp": {
-			          "Target": {
-			            "Entity": "bridge_disp"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_card"
-			            },
-			            "Object": {
-			              "Role": "bridge_disp"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_cards_have_bridge_disps"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "bridge_disp"
-			            },
-			            "Object": {
-			              "Role": "fact_card"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "bridge_disps_have_fact_cards"
-			        }
-			      ]
-			    },
-			    "fact_card_has_dim_card_type": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Card"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_card": {
-			          "Target": {
-			            "Entity": "fact_card"
-			          }
-			        },
-			        "dim_card_type": {
-			          "Target": {
-			            "Entity": "dim_card_type"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_card"
-			            },
-			            "Object": {
-			              "Role": "dim_card_type"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_cards_have_dim_card_types"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_card_type"
-			            },
-			            "Object": {
-			              "Role": "fact_card"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_card_types_have_fact_cards"
-			        }
-			      ]
-			    },
-			    "fact_card_has_dim_date": {
-			      "Binding": {
-			        "ConceptualEntity": "Fact_Card"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_card": {
-			          "Target": {
-			            "Entity": "fact_card"
-			          }
-			        },
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_card"
-			            },
-			            "Object": {
-			              "Role": "dim_date"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_cards_have_dim_dates"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "fact_card"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_fact_cards"
 			        }
 			      ]
 			    },

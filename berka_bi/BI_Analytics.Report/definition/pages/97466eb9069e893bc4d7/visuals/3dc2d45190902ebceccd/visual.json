@@ -26,7 +26,7 @@
                     }
                   },
                   {
-                    "value": "Cho vay thêm ở tầng rủi ro thấp (Trang 7): LDR 35% sau 1 năm (+22M), 50% sau 3 năm (+52M). Tổn thất dự kiến chỉ ~0,6M nhờ tỷ lệ vỡ nợ tầng này 2,5%.",
+                    "value": "Cho vay thêm ở tầng rủi ro thấp (Trang 7): mục tiêu LDR 35% sau 1 năm, 50% sau 3 năm. Tầng này có xác suất vỡ nợ bình quân chỉ 1,6%, dưới ngưỡng NPL 3%.",
                     "textStyle": {
                       "fontSize": "16pt"
                     }
