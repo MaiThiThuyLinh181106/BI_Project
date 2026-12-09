@@ -67,7 +67,7 @@ table Fact_Order
 				        {"amount", Currency.Type}
 				    }, "en-US"),
 				
-				    // dịch mục đích lệnh chi cho câu hỏi 14
+				    // dịch mục đích lệnh chi
 				    PurposeMap = [POJISTNE = "Bảo hiểm", SIPO = "Chi tiêu gia đình", LEASING = "Thuê tài sản", UVER = "Trả nợ vay"],
 				    AddPurposeName = Table.AddColumn(TypedColumns, "PurposeName", each
 				        if [k_symbol] = null or [k_symbol] = "" then "Không xác định"

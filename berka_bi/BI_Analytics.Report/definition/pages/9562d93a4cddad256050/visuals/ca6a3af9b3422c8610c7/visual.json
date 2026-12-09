@@ -172,5 +172,51 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1f9ae554b4768cc96f1b",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fact_Loan"
+              }
+            },
+            "Property": "duration"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ff054c93a80517d03892",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_M_RuiRo"
+              }
+            },
+            "Property": "Khoản vay bình quân"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1ed67c5ab370f82d3f9a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_M_RuiRo"
+              }
+            },
+            "Property": "Trả góp hàng tháng bình quân"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

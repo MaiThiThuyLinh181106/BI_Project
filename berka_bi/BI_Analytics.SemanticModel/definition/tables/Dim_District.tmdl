@@ -154,7 +154,7 @@ table Dim_District
 				    Source = Csv.Document(File.Contents(DataFolder & "district.csv"), [Delimiter=";", Columns=16, Encoding=1252, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
 				    
-				    // Đổi tên các cột A1 - A16 theo quy chuẩn
+				    // đổi tên các cột A1 - A16 theo quy chuẩn
 				    #"Renamed Columns" = Table.RenameColumns(#"Promoted Headers", {
 				        {"A1", "district_id"},
 				        {"A2", "district_name"},
@@ -174,7 +174,7 @@ table Dim_District
 				        {"A16", "num_crimes_96"}
 				    }),
 				
-				    // Xử lý giá trị "?" năm 1995 bằng cách lấy giá trị năm 1996 của huyện đó
+				    // xử lý giá trị ? 1995 = lấy giá trị năm 1996 của huyện đó
 				    #"Replaced Missing Unemploy95" = Table.ReplaceValue(
 				        #"Renamed Columns",
 				        each [unemploy_rate_95],
@@ -190,7 +190,7 @@ table Dim_District
 				        {"num_crimes_95"}
 				    ),
 				
-				    // Chuyển kiểu dữ liệu chuẩn
+				    
 				    #"Changed Type" = Table.TransformColumnTypes(#"Replaced Missing Crimes95", {
 				        {"district_id", Int64.Type},
 				        {"district_name", type text},

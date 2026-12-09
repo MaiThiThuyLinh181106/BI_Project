@@ -38,22 +38,6 @@ table _M_RuiRo
 		displayFolder: 5 Danh mục cho vay
 		lineageTag: 18da9852-744d-470a-bb1e-89ac5d5c3f5f
 
-	measure 'Dư nợ ước tính' = SUM(Fact_Loan[EstimatedOutstandingBalance])
-		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
-		displayFolder: 5 Danh mục cho vay
-		lineageTag: 775b7c20-fc31-4135-8e47-a10678312515
-
-		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
-
-	measure 'Tiêu đề quy mô giải ngân' =
-			
-			VAR SelectedRegion = SELECTEDVALUE(Dim_District[region], "Toàn quốc")
-			VAR SelectedYear = SELECTEDVALUE(Dim_Date[Year], "1993 - 1998")
-			RETURN
-			"Quy mô giải ngân cho vay khu vực " & SelectedRegion & " (" & SelectedYear & ")"
-		displayFolder: 5 Danh mục cho vay
-		lineageTag: 7d376451-c365-424e-9e9e-c49f952752aa
-
 	measure 'Tổng dư nợ xấu' =
 			
 			COALESCE(
@@ -97,19 +81,6 @@ table _M_RuiRo
 		formatString: 0.00%;-0.00%;0.00%
 		displayFolder: 6 Rủi ro & cảnh báo sớm
 		lineageTag: 0eca9ae3-c1da-4bf1-9d4b-f4a332627e60
-
-	measure 'Tổn thất dự kiến (EL)' = 0.45 * [Tổng dư nợ xấu]
-		formatString: #,0
-		displayFolder: 6 Rủi ro & cảnh báo sớm
-		lineageTag: 5c0a282d-64ae-4d8b-bf3d-a65c8bca9d2f
-
-	measure 'Tiêu đề xu hướng NPL' =
-			
-			VAR SelectedRegion = SELECTEDVALUE(Dim_District[region], "Toàn hệ thống")
-			RETURN
-			"Tỷ lệ nợ xấu (NPL) khu vực " & SelectedRegion & " so với ngưỡng an toàn 3.0%"
-		displayFolder: 6 Rủi ro & cảnh báo sớm
-		lineageTag: a8566a65-ab52-4d99-9f84-950472bd530f
 
 	measure 'Ngưỡng chuẩn NPL (3%)' = 0.03
 		displayFolder: 6 Rủi ro & cảnh báo sớm
@@ -210,6 +181,7 @@ table _M_RuiRo
 			    ML_LoanCreditScoring[Risk_Group] = "Rủi ro cao",
 			    Fact_Loan[status] IN { "B", "D" } )
 		formatString: 0
+		displayFolder: 8
 		lineageTag: 19b6bec8-3efa-455d-9108-e37885522b68
 
 	measure 'Vay tốt bị bỏ lỡ (mô hình)' =
@@ -218,12 +190,14 @@ table _M_RuiRo
 			    ML_LoanCreditScoring[Risk_Group] = "Rủi ro cao",
 			    Fact_Loan[status] IN { "A", "C" } )
 		formatString: 0
+		displayFolder: 8
 		lineageTag: 9662bbab-a49c-4ee0-85bb-673ae70e58c9
 
 	measure 'NPL nếu loại tầng rủi ro cao' =
 			
 			CALCULATE ( [Tỷ lệ nợ xấu (NPL)], ML_LoanCreditScoring[Risk_Group] <> "Rủi ro cao" )
 		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: 8
 		lineageTag: 250832a3-555d-42ce-9b7d-23b03bd56ab0
 
 	measure 'Dư nợ quá hạn (nhóm D)' =
@@ -233,27 +207,20 @@ table _M_RuiRo
 			    Fact_Loan[status] = "D"
 			)
 		formatString: #,0.00
+		displayFolder: 8
 		lineageTag: 5f94e3ae-0571-4af5-bce9-e7378eb01314
-
-	column Column1
-		dataType: string
-		isHidden
-		lineageTag: a0bd0b2d-396e-438c-bc24-79a0a6468db2
-		summarizeBy: none
-		sourceColumn: Column1
-
-		changedProperty = IsHidden
-
-		annotation SummarizationSetBy = Automatic
 
 	partition _M_RuiRo = m
 		mode: import
 		source =
 				let
 				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
-				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}})
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
 				in
-				    #"Changed Type"
+				    #"Removed Columns"
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
 

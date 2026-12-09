@@ -545,10 +545,12 @@ table _M_TaiChinh
 			        0
 			    )
 		formatString: 0
+		displayFolder: 4 Sản phẩm & bán chéo
 		lineageTag: ba38c917-6cbf-4251-8838-761993130520
 
 	measure 'Tỷ lệ TK ưu tiên' = DIVIDE ( [TK ưu tiên mời thẻ], [TK số dư cao chưa có thẻ] )
 		formatString: 0.00%;-0.00%;0.00%
+		displayFolder: 4 Sản phẩm & bán chéo
 		lineageTag: e5011465-200b-43ba-8237-a0d8734e320b
 
 	measure 'Chênh lệch số dư có thẻ' =
@@ -558,6 +560,7 @@ table _M_TaiChinh
 			    CALCULATE ( [Số dư bình quân / tài khoản], Dim_Account[CardStatus] = "Chưa có thẻ" )
 			) - 1
 		formatString: 0%;-0%;0%
+		displayFolder: 4 Sản phẩm & bán chéo
 		lineageTag: ef2af49a-4a34-41be-9fe0-b0abb81232f9
 
 	partition _M_TaiChinh = m

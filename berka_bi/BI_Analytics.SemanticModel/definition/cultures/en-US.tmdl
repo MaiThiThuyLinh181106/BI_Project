@@ -11527,32 +11527,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "M_rui_ro.column_1": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "_M_RuiRo",
-			          "ConceptualProperty": "Column1"
-			        }
-			      },
-			      "State": "Generated",
-			      "Visibility": {
-			        "Value": "Hidden"
-			      },
-			      "Terms": [
-			        {
-			          "column 1": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "Column1": {
-			            "Type": "Noun",
-			            "State": "Generated",
-			            "Weight": 0.99
-			          }
-			        }
-			      ]
-			    },
 			    "M_rui_ro.tổng_số_khoản_vay": {
 			      "Definition": {
 			        "Binding": {
@@ -11653,38 +11627,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "M_rui_ro.dư_nợ_ước_tính": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "_M_RuiRo",
-			          "ConceptualProperty": "Dư nợ ước tính"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "dư nợ ước tính": {
-			            "State": "Generated"
-			          }
-			        }
-			      ]
-			    },
-			    "M_rui_ro.tiêu_đề_quy_mô_giải_ngân": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "_M_RuiRo",
-			          "ConceptualProperty": "Tiêu đề quy mô giải ngân"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "tiêu đề quy mô giải ngân": {
-			            "State": "Generated"
-			          }
-			        }
-			      ]
-			    },
 			    "M_rui_ro.tổng_dư_nợ_xấu": {
 			      "Definition": {
 			        "Binding": {
@@ -11763,44 +11705,6 @@ cultureInfo en-US
 			          "tỷ lệ quá hạn": {
 			            "State": "Generated",
 			            "Weight": 0.75
-			          }
-			        }
-			      ]
-			    },
-			    "M_rui_ro.tổn_thất_dự_kiến_EL": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "_M_RuiRo",
-			          "ConceptualProperty": "Tổn thất dự kiến (EL)"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "tổn thất dự kiến (EL)": {
-			            "State": "Generated"
-			          }
-			        },
-			        {
-			          "tổn thất dự kiến": {
-			            "State": "Generated",
-			            "Weight": 0.75
-			          }
-			        }
-			      ]
-			    },
-			    "M_rui_ro.tiêu_đề_xu_hướng_NPL": {
-			      "Definition": {
-			        "Binding": {
-			          "ConceptualEntity": "_M_RuiRo",
-			          "ConceptualProperty": "Tiêu đề xu hướng NPL"
-			        }
-			      },
-			      "State": "Generated",
-			      "Terms": [
-			        {
-			          "tiêu đề xu hướng NPL": {
-			            "State": "Generated"
 			          }
 			        }
 			      ]

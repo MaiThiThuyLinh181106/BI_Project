@@ -114,14 +114,14 @@ table Dim_TransType
 				        if [k_symbol] = "" then "Không xác định"
 				        else Record.FieldOrDefault(PurposeMap, [k_symbol], [k_symbol]), type text),
 				
-				    // nhóm kênh giao dịch cho câu hỏi 5
+				    // nhóm kênh giao dịch
 				    AddChannel = Table.AddColumn(AddPurposeName, "Channel", each
 				        if [operation] = "VYBER KARTOU" then "Thẻ"
 				        else if [operation] = "PREVOD Z UCTU" or [operation] = "PREVOD NA UCET" then "Chuyển khoản"
 				        else if [operation] = "VKLAD" or [operation] = "VYBER" then "Tiền mặt"
 				        else "Ngân hàng tự ghi", type text),
 				
-				    // cờ thu nhập phí cho KPI K04
+				    // cờ thu nhập phí
 				    AddIsFeeIncome = Table.AddColumn(AddChannel, "IsFeeIncome", each
 				        [k_symbol] = "SLUZBY" or [k_symbol] = "SANKC. UROK", type logical)
 				in

@@ -113,7 +113,7 @@ table Fact_Loan
 				        {"status", type text}
 				    }, "en-US"),
 				
-				    // 1. Chuyển date sang kiểu Date
+				    // chuyển date thành Date
 				    #"Added LoanDate" = Table.AddColumn(#"Changed Type Base", "LoanDate", each
 				        #date(
 				            1900 + Number.IntegerDivide([date], 10000),
@@ -122,21 +122,18 @@ table Fact_Loan
 				        ), type date),
 				    #"Removed Date" = Table.RemoveColumns(#"Added LoanDate", {"date"}),
 				
-				    // 2. Ngày đáo hạn = LoanDate + duration (tháng)
+				    // ngày đáo hạn = LoanDate + duration
 				    #"Added MaturityDate" = Table.AddColumn(#"Removed Date", "MaturityDate", each
 				        Date.AddMonths([LoanDate], [duration]), type date),
 				
-				    // 3. Số ngày từ lúc mở tài khoản đến lúc vay (DaysToLoan)
+				    // số ngày từ lúc mở tài khoản đến lúc vay
 				    #"Merged Account" = Table.NestedJoin(#"Added MaturityDate", {"account_id"}, Dim_Account, {"account_id"}, "Dim_Account", JoinKind.LeftOuter),
 				    #"Expanded Account" = Table.ExpandTableColumn(#"Merged Account", "Dim_Account", {"AccountOpenDate"}, {"AccountOpenDate"}),
 				    #"Added DaysToLoan" = Table.AddColumn(#"Expanded Account", "DaysToLoan", each
 				        Duration.Days([LoanDate] - [AccountOpenDate]), Int64.Type),
 				    #"Removed AccountOpenDate" = Table.RemoveColumns(#"Added DaysToLoan", {"AccountOpenDate"}),
 				
-				    // 4. Ước tính dư nợ tại 31/12/1998 (EstimatedOutstandingBalance)
-				    // - Nhóm A: đã tất toán đầy đủ -> dư nợ = 0
-				    // - Nhóm B: hợp đồng vỡ nợ -> dư nợ rủi ro bằng toàn bộ khoản vay [amount]
-				    // - Nhóm C & D: đang trả nợ -> lấy amount trừ đi số tiền đã trả góp đến 31/12/1998
+				    // ước tính dư nợ tại 1998
 				    #"Added OutstandingBalance" = Table.AddColumn(#"Removed AccountOpenDate", "EstimatedOutstandingBalance", each
 				        if [status] = "A" then 0
 				        else if [status] = "B" then [amount]
