@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "b89c80829b9c14c7ba9a",
   "position": {
-    "x": 818.85934614768678,
-    "y": 98.471961648792828,
+    "x": 666.62854096493572,
+    "y": 98.821818886761832,
     "z": 3000,
     "height": 120,
-    "width": 300,
+    "width": 280,
     "tabOrder": 3000
   },
   "visual": {
@@ -100,7 +100,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'LDR(cho vay/ tiền gửi'"
+                  "Value": "'LDR(cho vay/ tiền gửi)'"
                 }
               }
             },

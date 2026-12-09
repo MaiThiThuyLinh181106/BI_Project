@@ -530,6 +530,13 @@ table _M_TaiChinh
 		displayFolder: 4 Sản phẩm & bán chéo
 		lineageTag: ef2af49a-4a34-41be-9fe0-b0abb81232f9
 
+	measure 'Tiền gửi chưa cho vay' =
+			
+			[Tổng số dư tiền gửi] - [Dư nợ cho vay cuối kỳ]
+		formatString: #,0
+		displayFolder: 1 Tổng quan
+		lineageTag: 9687956a-69a7-4137-8c7f-76ec6eab71c6
+
 	partition _M_TaiChinh = m
 		mode: import
 		source =
